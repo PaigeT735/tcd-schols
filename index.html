@@ -54,12 +54,15 @@
             <button class="icon-btn search-trigger" id="search-open" type="button" aria-label="Search">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
             </button>
+            <button class="icon-btn" id="focus-on" type="button" aria-label="Zoom in: hide menus and tabs" title="Zoom in (hide menus and tabs)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></button>
             <button class="icon-btn" id="theme" type="button" aria-label="Switch theme"></button>
           </div>
         </div>
         <nav class="subtabs" id="subtabs" aria-label="Papers in this section"></nav>
+        <nav class="subtabs subtabs--chapters" id="chaptertabs" aria-label="Chapters" hidden></nav>
       </header>
       <main class="page" id="page"></main>
+      <button class="focus-exit" id="focus-off" type="button" aria-label="Zoom out: show menus and tabs" title="Zoom out (show menus and tabs)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h6v6"/><path d="M20 10h-6V4"/><path d="M14 10l7-7"/><path d="M3 21l7-7"/></svg></button>
     </div>
   </div>
   <script type="module" src="src/main.js"></script>

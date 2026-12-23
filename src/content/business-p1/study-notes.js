@@ -4,7 +4,7 @@ export default {
  "label": "Study Notes",
  "kind": "notes",
  "title": "Business Paper 1: study notes",
- "summary": "Every essay plan, every 2026 fact file and the 2025–26 current-affairs knowledge base for Business Paper 1, rebuilt as study notes organised by topic rather than by question, with one page per topic: use the chapter tabs below to move between them. Chapter 1 explains the core concepts from scratch; chapters 2 to 14 cover each subject area in full; chapter 15 connects the 2026 events and gives a glossary; chapter 16 is a reference table of thinkers.",
+ "summary": "Every essay plan, every 2026 fact file and the 2025–26 current-affairs knowledge base for Business Paper 1, rebuilt as study notes organised by topic rather than by question, with one page per topic: use the numbered chapter tabs at the top to move between them, and the zoom arrows (top right) to hide everything but the notes. Chapter 1 explains the core concepts from scratch; chapters 2 to 14 cover each subject area in full; chapter 15 connects the 2026 events and gives a glossary; chapter 16 is a reference table of thinkers.",
  "meta": [
   [
    "Chapters",

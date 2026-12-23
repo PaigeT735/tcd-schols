@@ -75,7 +75,18 @@ function renderTop(route) {
     .map((t) => `<a class="subtab" href="${href(subject, paper, t)}" ${t === sitting ? 'aria-current="page"' : ''}>${t.num ? `<span class="subtab__num">${t.num}</span>` : ''}${t.label}</a>`)
     .join('');
   $('[aria-current="page"]', sub)?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
-  document.documentElement.style.setProperty('--top-h', paper.sittings.length ? '104px' : '56px');
+  const chap = $('#chaptertabs');
+  const subpages = !!sitting?.subpages;
+  chap.hidden = !subpages;
+  if (subpages) {
+    const cur = chapterOf(sitting, route.anchor);
+    chap.innerHTML = sitting.sections
+      .map((s, i) => `<a class="subtab" href="${href(subject, paper, sitting, s.id)}" ${s === cur ? 'aria-current="page"' : ''}><span class="subtab__num">${i + 1}</span>${inline(s.short ?? s.title)}</a>`)
+      .join('');
+    const a = $('[aria-current="page"]', chap);
+    if (a) chap.scrollLeft = a.offsetLeft - (chap.clientWidth - a.offsetWidth) / 2;
+  } else chap.innerHTML = '';
+  document.documentElement.style.setProperty('--top-h', (paper.sittings.length ? 104 : 56) + (subpages ? 48 : 0) + 'px');
 }
 
 /* ==========================================================================
@@ -206,9 +217,6 @@ function renderChapter(route) {
   const ch = chapterOf(sitting, route.anchor);
   const n = secs.indexOf(ch);
   const link = (s) => href(subject, paper, sitting, s.id);
-  const tabs = `<nav class="chapters" aria-label="Chapters">${secs
-    .map((s, i) => `<a class="chapter-pill" href="${link(s)}" ${s === ch ? 'aria-current="page"' : ''}><span class="chapter-pill__num">${i + 1}</span>${inline(s.short ?? s.title)}</a>`)
-    .join('')}</nav>`;
   // "chapter 6" in the text becomes a link to that sub-page
   const body = md(ch.md).replace(/\b([Cc]hapter) (\d{1,2})\b/g, (m, w, d) => {
     const t = secs[Number(d) - 1];
@@ -217,7 +225,7 @@ function renderChapter(route) {
   const pager = `<nav class="pager">${n > 0 ? `<a class="pager__btn" href="${link(secs[n - 1])}"><span>Previous</span>${n}. ${inline(secs[n - 1].short ?? secs[n - 1].title)}</a>` : '<span></span>'}${
     n < secs.length - 1 ? `<a class="pager__btn pager__btn--next" href="${link(secs[n + 1])}"><span>Next</span>${n + 2}. ${inline(secs[n + 1].short ?? secs[n + 1].title)}</a>` : '<span></span>'}</nav>`;
   $('#page').innerHTML =
-    hero(route) + tabs +
+    hero(route) +
     `<section class="panel" id="${sitting.id}-${ch.id}"><p class="chapter-eyebrow">Chapter ${n + 1} of ${secs.length}</p><h2 class="panel__title">${inline(ch.title)}</h2><div class="chapter-contents"></div><div class="md">${body}</div></section>` +
     pager;
   const heads = $$('#page .panel .md > h3');
@@ -225,8 +233,6 @@ function renderChapter(route) {
   if (heads.length > 1)
     $('#page .chapter-contents').outerHTML = contents(heads.map((h) => [`#${h.id}`, h.textContent]), 'In this chapter');
   else $('#page .chapter-contents').remove();
-  const bar = $('#page .chapters'), cur = $('.chapter-pill[aria-current]', bar);
-  if (bar && cur && bar.scrollWidth > bar.clientWidth) bar.scrollLeft = cur.offsetLeft - bar.offsetLeft - (bar.clientWidth - cur.offsetWidth) / 2;
   document.title = `${ch.short ?? ch.title} · ${sitting.label} · ${subject.label} ${paper.label} · ${SITE.title}`;
 }
 
@@ -297,6 +303,16 @@ $('#collapse').addEventListener('click', () => {
 $('#menu').addEventListener('click', () => (shell.dataset.drawer = shell.dataset.drawer === 'true' ? 'false' : 'true'));
 $('#scrim').addEventListener('click', () => (shell.dataset.drawer = 'false'));
 shell.dataset.collapsed = String(store.get('schols-collapsed', false));
+
+/* Zoom (focus) mode: hide sidebar, top bars and page header, leaving just the content */
+function setFocus(on) {
+  document.documentElement.dataset.focus = String(on);
+  store.set('schols-focus', on);
+}
+$('#focus-on').addEventListener('click', () => setFocus(true));
+$('#focus-off').addEventListener('click', () => setFocus(false));
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && document.documentElement.dataset.focus === 'true' && !e.target.closest('input')) setFocus(false); });
+setFocus(store.get('schols-focus', false));
 
 /* Theme */
 function paintTheme() {

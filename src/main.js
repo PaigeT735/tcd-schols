@@ -219,7 +219,7 @@ function renderChapter(route) {
   const n = secs.indexOf(ch);
   const link = (s) => href(subject, paper, sitting, s.id);
   // "chapter 6" in the text becomes a link to that sub-page
-  const word = sitting.unit ? 'Parts?' : '[Cc]hapter';
+  const word = sitting.unit ? `${sitting.unit}s?` : '[Cc]hapter';
   const body = md(ch.md).replace(new RegExp(`(?<!(?:document|BUU1158\\d), )\\b(${word}) (\\d{1,2})((?:\\.\\d+)?)\\b`, 'g'), (m, w, d, sub) => {
     const t = sitting.unit ? secs.find((x) => x.num === d) : secs[Number(d) - 1];
     return t && t !== ch ? `<a class="xref" href="${link(t)}">${w} ${d}${sub}</a>` : m;

@@ -13,7 +13,8 @@ import p2jan2023 from './business-p2/jan-2023.js';
 import p2jan2025 from './business-p2/jan-2025.js';
 import p2jan2026 from './business-p2/jan-2026.js';
 import p2mock2027 from './business-p2/mock-2027.js';
-import p2notes from './business-p2/study-notes.js';
+import p2notes570 from './business-p2/buu11570.js';
+import p2notes580 from './business-p2/buu11580.js';
 
 import mockSections from './business-p2-mock/index.js';
 
@@ -41,7 +42,7 @@ export const SUBJECTS = [
         id: 'p2',
         label: 'Paper 2',
         title: 'Business Paper 2: Sustainable Development and Management',
-        sittings: [p2guide, p2notes, p2jan2022, p2jan2023, p2jan2025, p2jan2026, p2mock2027],
+        sittings: [p2guide, p2notes570, p2notes580, p2jan2022, p2jan2023, p2jan2025, p2jan2026, p2mock2027],
       },
       {
         id: 'p2-mock',

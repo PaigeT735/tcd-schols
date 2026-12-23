@@ -81,7 +81,7 @@ function renderTop(route) {
   if (subpages) {
     const cur = chapterOf(sitting, route.anchor);
     chap.innerHTML = sitting.sections
-      .map((s, i) => `<a class="subtab" href="${href(subject, paper, sitting, s.id)}" ${s === cur ? 'aria-current="page"' : ''}><span class="subtab__num">${i + 1}</span>${inline(s.short ?? s.title)}</a>`)
+      .map((s, i) => `<a class="subtab" href="${href(subject, paper, sitting, s.id)}" ${s === cur ? 'aria-current="page"' : ''}>${chapNum(sitting, s, i) ? `<span class="subtab__num">${chapNum(sitting, s, i)}</span>` : ''}${inline(s.short ?? s.title)}</a>`)
       .join('');
     const a = $('[aria-current="page"]', chap);
     if (a) chap.scrollLeft = a.offsetLeft - (chap.clientWidth - a.offsetWidth) / 2;
@@ -209,6 +209,7 @@ function renderPage(route) {
 
 /* Study notes split into one sub-page per chapter: #/<subject>/<paper>/<sitting>/<chapter> */
 const chapterOf = (sitting, id) => sitting.sections.find((s) => s.id === id) ?? sitting.sections[0];
+const chapNum = (sitting, s, i) => (sitting.unit ? s.num ?? '' : String(i + 1));
 const headingId = (sitting, ch, i) => `${sitting.id}-${ch.id}-h${i + 1}`;
 
 function renderChapter(route) {
@@ -218,15 +219,16 @@ function renderChapter(route) {
   const n = secs.indexOf(ch);
   const link = (s) => href(subject, paper, sitting, s.id);
   // "chapter 6" in the text becomes a link to that sub-page
-  const body = md(ch.md).replace(/\b([Cc]hapter) (\d{1,2})\b/g, (m, w, d) => {
-    const t = secs[Number(d) - 1];
-    return t && t !== ch ? `<a class="xref" href="${link(t)}">${w} ${d}</a>` : m;
+  const word = sitting.unit ? 'Parts?' : '[Cc]hapter';
+  const body = md(ch.md).replace(new RegExp(`(?<!(?:document|BUU1158\\d), )\\b(${word}) (\\d{1,2})((?:\\.\\d+)?)\\b`, 'g'), (m, w, d, sub) => {
+    const t = sitting.unit ? secs.find((x) => x.num === d) : secs[Number(d) - 1];
+    return t && t !== ch ? `<a class="xref" href="${link(t)}">${w} ${d}${sub}</a>` : m;
   });
-  const pager = `<nav class="pager">${n > 0 ? `<a class="pager__btn" href="${link(secs[n - 1])}"><span>Previous</span>${n}. ${inline(secs[n - 1].short ?? secs[n - 1].title)}</a>` : '<span></span>'}${
-    n < secs.length - 1 ? `<a class="pager__btn pager__btn--next" href="${link(secs[n + 1])}"><span>Next</span>${n + 2}. ${inline(secs[n + 1].short ?? secs[n + 1].title)}</a>` : '<span></span>'}</nav>`;
+  const pager = `<nav class="pager">${n > 0 ? `<a class="pager__btn" href="${link(secs[n - 1])}"><span>Previous</span>${chapNum(sitting, secs[n - 1], n - 1) ? chapNum(sitting, secs[n - 1], n - 1) + '. ' : ''}${inline(secs[n - 1].short ?? secs[n - 1].title)}</a>` : '<span></span>'}${
+    n < secs.length - 1 ? `<a class="pager__btn pager__btn--next" href="${link(secs[n + 1])}"><span>Next</span>${chapNum(sitting, secs[n + 1], n + 1) ? chapNum(sitting, secs[n + 1], n + 1) + '. ' : ''}${inline(secs[n + 1].short ?? secs[n + 1].title)}</a>` : '<span></span>'}</nav>`;
   $('#page').innerHTML =
     hero(route) +
-    `<section class="panel" id="${sitting.id}-${ch.id}"><p class="chapter-eyebrow">Chapter ${n + 1} of ${secs.length}</p><h2 class="panel__title">${inline(ch.title)}</h2><div class="chapter-contents"></div><div class="md">${body}</div></section>` +
+    `<section class="panel" id="${sitting.id}-${ch.id}"><p class="chapter-eyebrow">${sitting.unit ? (ch.num ? `${sitting.unit} ${ch.num}` : inline(ch.short ?? 'Overview')) : `Chapter ${n + 1} of ${secs.length}`}</p><h2 class="panel__title">${inline(ch.title)}</h2><div class="chapter-contents"></div><div class="md">${body}</div></section>` +
     pager;
   const heads = $$('#page .panel .md > h3');
   heads.forEach((h, i) => (h.id = headingId(sitting, ch, i)));
@@ -340,11 +342,11 @@ for (const s of SUBJECTS)
       if (t.subpages)
         t.sections.forEach((x, ci) => {
           const parts = x.md.split(/^## /m);
-          INDEX.push({ where: `${where} · ${ci + 1}. ${x.short ?? x.title}`, title: x.title, url: href(s, p, t, x.id), text: plain(x.title + ' ' + parts[0]) });
+          INDEX.push({ where: `${where} · ${chapNum(t, x, ci) ? chapNum(t, x, ci) + '. ' : ''}${x.short ?? x.title}`, title: x.title, url: href(s, p, t, x.id), text: plain(x.title + ' ' + parts[0]) });
           parts.slice(1).forEach((part, hi) => {
             const nl = part.indexOf('\n');
             const head = nl < 0 ? part : part.slice(0, nl);
-            INDEX.push({ where: `${where} · ${ci + 1}. ${x.short ?? x.title}`, title: head, url: href(s, p, t, x.id), jump: headingId(t, x, hi), text: plain(head + ' ' + part) });
+            INDEX.push({ where: `${where} · ${chapNum(t, x, ci) ? chapNum(t, x, ci) + '. ' : ''}${x.short ?? x.title}`, title: head, url: href(s, p, t, x.id), jump: headingId(t, x, hi), text: plain(head + ' ' + part) });
           });
         });
       else (t.sections ?? []).forEach((x) => INDEX.push({ where, title: x.title, url: href(s, p, t) + '', jump: `${t.id}-${x.id}`, text: plain(x.title + ' ' + x.md) }));

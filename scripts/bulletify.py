@@ -68,7 +68,7 @@ def words(s):
     return len(re.findall(r'\w+', s))
 
 
-def bulletify(src, unit=2):
+def bulletify(src, unit=2, split_items=True):
     lines = src.split('\n')
     out, i = [], 0
     while i < len(lines):
@@ -83,7 +83,7 @@ def bulletify(src, unit=2):
             while i < len(lines) and lines[i].strip() and not LIST_RE.match(lines[i]) \
                     and not BLOCK_RE.match(lines[i].strip()) and lines[i].startswith(' '):
                 text += ' ' + lines[i].strip(); i += 1
-            ss = sentences(text)
+            ss = sentences(text) if split_items else [text]
             if len(ss) >= 3 or (len(ss) == 2 and words(text) > 40):
                 out.append(f'{indent}{marker} {ss[0]}')
                 # children go one level deeper than this item (match existing children if any)
@@ -93,7 +93,7 @@ def bulletify(src, unit=2):
                     if nm and len(nm.group(1)) > len(indent):
                         child = nm.group(1)
                 out += [f'{child}- {s}' for s in ss[1:]]
-            elif len(ss) == 1 and words(text) > 25 and len(clauses(text)) >= 2:
+            elif split_items and len(ss) == 1 and words(text) > 25 and len(clauses(text)) >= 2:
                 cs = clauses(text)
                 child = indent + ' ' * unit
                 if i < len(lines):

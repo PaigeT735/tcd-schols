@@ -148,6 +148,10 @@ function renderPage(route) {
     page.innerHTML = hero(route) + `<div class="empty glass"><h2>No papers here yet</h2>${md(paper.empty ?? 'Send the papers over and they will appear as tabs here, in the same format as Business Paper 1.')}</div>`;
     return;
   }
+  if (sitting.kind === 'notes' && sitting.subpages) {
+    renderChapter(route);
+    return;
+  }
   if (sitting.kind === 'guide' || sitting.kind === 'notes') {
     const numbered = sitting.kind === 'notes';
     page.innerHTML =
@@ -192,6 +196,40 @@ function renderPage(route) {
       .join('');
 }
 
+/* Study notes split into one sub-page per chapter: #/<subject>/<paper>/<sitting>/<chapter> */
+const chapterOf = (sitting, id) => sitting.sections.find((s) => s.id === id) ?? sitting.sections[0];
+const headingId = (sitting, ch, i) => `${sitting.id}-${ch.id}-h${i + 1}`;
+
+function renderChapter(route) {
+  const { subject, paper, sitting } = route;
+  const secs = sitting.sections;
+  const ch = chapterOf(sitting, route.anchor);
+  const n = secs.indexOf(ch);
+  const link = (s) => href(subject, paper, sitting, s.id);
+  const tabs = `<nav class="chapters" aria-label="Chapters">${secs
+    .map((s, i) => `<a class="chapter-pill" href="${link(s)}" ${s === ch ? 'aria-current="page"' : ''}><span class="chapter-pill__num">${i + 1}</span>${inline(s.short ?? s.title)}</a>`)
+    .join('')}</nav>`;
+  // "chapter 6" in the text becomes a link to that sub-page
+  const body = md(ch.md).replace(/\b([Cc]hapter) (\d{1,2})\b/g, (m, w, d) => {
+    const t = secs[Number(d) - 1];
+    return t && t !== ch ? `<a class="xref" href="${link(t)}">${w} ${d}</a>` : m;
+  });
+  const pager = `<nav class="pager">${n > 0 ? `<a class="pager__btn" href="${link(secs[n - 1])}"><span>Previous</span>${n}. ${inline(secs[n - 1].short ?? secs[n - 1].title)}</a>` : '<span></span>'}${
+    n < secs.length - 1 ? `<a class="pager__btn pager__btn--next" href="${link(secs[n + 1])}"><span>Next</span>${n + 2}. ${inline(secs[n + 1].short ?? secs[n + 1].title)}</a>` : '<span></span>'}</nav>`;
+  $('#page').innerHTML =
+    hero(route) + tabs +
+    `<section class="panel" id="${sitting.id}-${ch.id}"><p class="chapter-eyebrow">Chapter ${n + 1} of ${secs.length}</p><h2 class="panel__title">${inline(ch.title)}</h2><div class="chapter-contents"></div><div class="md">${body}</div></section>` +
+    pager;
+  const heads = $$('#page .panel .md > h3');
+  heads.forEach((h, i) => (h.id = headingId(sitting, ch, i)));
+  if (heads.length > 1)
+    $('#page .chapter-contents').outerHTML = contents(heads.map((h) => [`#${h.id}`, h.textContent]), 'In this chapter');
+  else $('#page .chapter-contents').remove();
+  const bar = $('#page .chapters'), cur = $('.chapter-pill[aria-current]', bar);
+  if (bar && cur && bar.scrollWidth > bar.clientWidth) bar.scrollLeft = cur.offsetLeft - bar.offsetLeft - (bar.clientWidth - cur.offsetWidth) / 2;
+  document.title = `${ch.short ?? ch.title} · ${sitting.label} · ${subject.label} ${paper.label} · ${SITE.title}`;
+}
+
 /* ==========================================================================
    Interactions
    ========================================================================== */
@@ -204,6 +242,7 @@ function setOpen(card, open) {
 }
 
 function focusAnchor(route, smooth) {
+  if (route.sitting?.subpages) { window.scrollTo(0, 0); return; }
   if (!route.anchor || !route.sitting) { if (!smooth) window.scrollTo(0, 0); return; }
   const el = document.getElementById(`${route.sitting.id}-${route.anchor}`);
   if (!el) return;
@@ -282,7 +321,17 @@ for (const s of SUBJECTS)
     for (const t of p.sittings) {
       const where = `${s.label} ${p.label} · ${t.label}`;
       (t.questions ?? []).forEach((q) => INDEX.push({ where, title: q.title, url: href(s, p, t, q.id), text: plain([q.title, q.prompt, (q.tags ?? []).join(' '), q.plan, q.evidence].join(' ')) }));
-      (t.sections ?? []).forEach((x) => INDEX.push({ where, title: x.title, url: href(s, p, t) + '', jump: `${t.id}-${x.id}`, text: plain(x.title + ' ' + x.md) }));
+      if (t.subpages)
+        t.sections.forEach((x, ci) => {
+          const parts = x.md.split(/^## /m);
+          INDEX.push({ where: `${where} · ${ci + 1}. ${x.short ?? x.title}`, title: x.title, url: href(s, p, t, x.id), text: plain(x.title + ' ' + parts[0]) });
+          parts.slice(1).forEach((part, hi) => {
+            const nl = part.indexOf('\n');
+            const head = nl < 0 ? part : part.slice(0, nl);
+            INDEX.push({ where: `${where} · ${ci + 1}. ${x.short ?? x.title}`, title: head, url: href(s, p, t, x.id), jump: headingId(t, x, hi), text: plain(head + ' ' + part) });
+          });
+        });
+      else (t.sections ?? []).forEach((x) => INDEX.push({ where, title: x.title, url: href(s, p, t) + '', jump: `${t.id}-${x.id}`, text: plain(x.title + ' ' + x.md) }));
       (t.groups ?? []).forEach((g) => g.topics.forEach((x) => INDEX.push({ where: `${where} · ${g.short ?? g.title}`, title: x.title, url: href(s, p, t, x.id), text: plain([x.title, x.hook, x.md].join(' ')) })));
     }
 
@@ -348,15 +397,15 @@ $('#search-open').addEventListener('click', () => { $('.searchbox').classList.to
 let last = null;
 function route() {
   const r = parseRoute();
-  const key = `${r.subject.id}/${r.paper.id}/${r.sitting?.id}`;
+  const key = `${r.subject.id}/${r.paper.id}/${r.sitting?.id}` + (r.sitting?.subpages ? `/${chapterOf(r.sitting, r.anchor).id}` : '');
   renderSidebar(r);
   renderTop(r);
   if (key !== last) {
     renderPage(r);
-    document.title = `${r.sitting ? r.sitting.label + ' · ' : ''}${r.subject.label} ${r.paper.label} · ${SITE.title}`;
+    if (!r.sitting?.subpages) document.title = `${r.sitting ? r.sitting.label + ' · ' : ''}${r.subject.label} ${r.paper.label} · ${SITE.title}`;
     focusAnchor(r, false);
     last = key;
-  } else {
+  } else if (!r.sitting?.subpages) {
     focusAnchor(r, true);
   }
   shell.dataset.drawer = 'false';

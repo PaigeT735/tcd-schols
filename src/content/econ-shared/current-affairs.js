@@ -4,11 +4,11 @@ export default {
  "label": "Current affairs",
  "kind": "guide",
  "title": "Current affairs for the economics papers (to 23 December 2026)",
- "summary": "Recent events that make good applications in Paper 1 explanation questions, each linked to the theory it illustrates. Figures were checked on 23 December 2026. Several items draw on your Business Paper 1 chapters, whose sources are listed there.",
+ "summary": "Recent events that make good applications in Paper 1 explanation questions, each linked to the theory it illustrates. Figures were checked on 23 December 2026. Several items draw on your Business Paper 1 topics, whose sources are listed there. Re-checked in the December audit (24 December 2026): chapter references updated to the renumbered Business topics and each item linked to Dr Lai's lecture examples where one exists.",
  "meta": [
   [
    "Checked",
-   "23 Dec 2026"
+   "23 Dec 2026; audited 24 Dec"
   ],
   [
    "Items",
@@ -24,27 +24,27 @@ export default {
   {
    "id": "min-wage",
    "title": "Irish minimum wage rises to €14.94 (1 January 2027)",
-   "md": "- **Fact:** the national minimum wage rises from €14.15 to **€14.94** an hour on 1 January 2027 (Budget 2027; National Minimum Wage Order 2026). The 3% USC threshold rises to €30,300 so that minimum-wage earners stay out of the higher band (Eversheds Sutherland, Budget 2027 highlights).\n- **Theory:** labour demand and the elasticity of substitution (Topics 4, 14). The job cost of a wage floor rises with $\\sigma$ and with product-demand elasticity (Hicks–Marshall). Labour supply: a higher wage has ambiguous effects on hours.\n- **Exam use:** the USC adjustment is a real example of designing the budget constraint to avoid a kink, i.e. a rise in the effective marginal tax rate just above the minimum wage."
+   "md": "- **Fact:** the national minimum wage rises from €14.15 to **€14.94** an hour on 1 January 2027 (Budget 2027; National Minimum Wage Order 2026). The 3% USC threshold rises to €30,300 so that minimum-wage earners stay out of the higher band (Eversheds Sutherland, Budget 2027 highlights).\n- **Theory:** price floors and the labour market (Topic 5). The competitive model predicts unemployment if the floor binds; Dr Lai's lecture slide shows **Dube, Lester and Reich (2010)**, who found earnings rose without detectable job losses, and asks why (monopsony and search frictions are the standard answers). Labour supply: a higher wage has ambiguous effects on hours (Topic 2).\n- **Exam use:** the USC adjustment is a real example of designing the budget constraint to avoid a kink, i.e. a rise in the effective marginal tax rate just above the minimum wage."
   },
   {
    "id": "tariffs",
    "title": "US tariffs: legal vs economic incidence",
-   "md": "- **Fact:** about 94% of 2025 US tariffs passed through into US import prices (NBER); the US Supreme Court ruled the emergency tariffs unlawful on 20 February 2026, and about $166bn of refunds became owed to importers. (Business P1 notes, Chapter 5.)\n- **Theory:** tax incidence (Topic 5). The importer writes the cheque, but buyers bore most of the cost. The refund goes to the legal payer, not the economic bearer.\n- **Exam use:** tax incidence questions (2016, 2020, 2023, 2024)."
+   "md": "- **Fact:** about 94% of 2025 US tariffs passed through into US import prices (NBER); the US Supreme Court ruled the emergency tariffs unlawful on 20 February 2026, and about $166bn of refunds became owed to importers. (Business Paper 1, Supplementary Topic 7.)\n- **Theory:** tax incidence (Topic 5). The importer writes the cheque, but buyers bore most of the cost. The refund goes to the legal payer, not the economic bearer.\n- **Exam use:** tax incidence questions (2016, 2020, 2023, 2024)."
   },
   {
    "id": "energy",
    "title": "The 2026 energy shock",
-   "md": "- **Fact:** the Iran conflict and disruption around the Strait of Hormuz raised oil and gas prices from March 2026; the IEA coordinated a 400m-barrel stock release (11 March 2026). (Business P1 notes, Chapter 6.)\n- **Theory:**\n  - low short-run elasticity of substitution between energy and other inputs explains the large output and price effects;\n  - incidence of energy taxes;\n  - windfall profits as rents.\n- **Exam use:** short-run vs long-run elasticities in incidence; σ's policy significance."
+   "md": "- **Fact:** the Iran conflict and disruption around the Strait of Hormuz raised oil and gas prices from March 2026; the IEA coordinated a 400m-barrel stock release (11 March 2026). (Business Paper 1, Supplementary Topic 8.)\n- **Theory:**\n  - low short-run elasticity of substitution between energy and other inputs explains the large output and price effects;\n  - incidence of energy taxes;\n  - windfall profits as rents.\n- **Exam use:** short-run vs long-run elasticities in incidence; σ's policy significance."
   },
   {
    "id": "rent",
    "title": "Ireland's new rent controls (1 March 2026)",
-   "md": "- **Fact:** a national rent-control system replaced Rent Pressure Zones, allowing rents to reset to market levels between six-year tenancies (RTB). (Business P1 notes, Chapter 3.)\n- **Theory:** price ceilings (Topic 5). Shortage, deadweight loss, non-price rationing. The redesign trades tenant protection for supply incentives (long-run supply elasticity)."
+   "md": "- **Fact:** a national rent-control system replaced Rent Pressure Zones, allowing rents to reset to market levels between six-year tenancies (RTB). (Business Paper 1, Topic 6.)\n- **Theory:** price ceilings (Topic 5). Shortage, deadweight loss, non-price rationing. The redesign trades tenant protection for supply incentives (long-run supply elasticity)."
   },
   {
    "id": "ai",
    "title": "AI and the demand for labour",
-   "md": "- **Fact:** employment of 22–25-year-olds in the most AI-exposed occupations was about 19% below trend by August 2026, mainly through reduced hiring (Stanford Digital Economy Lab). (Business P1 notes, Chapter 1.)\n- **Theory:** substitution vs output effects of cheaper \"capital\" (AI). Whether AI substitutes for or complements labour depends on σ by task. Job polarisation.\n- **Exam use:** the policy significance of the elasticity of substitution (asked almost every year)."
+   "md": "- **Fact:** employment of 22–25-year-olds in the most AI-exposed occupations was about 19% below trend by August 2026, mainly through reduced hiring (Stanford Digital Economy Lab). (Business Paper 1, Topic 4.)\n- **Theory:** substitution vs output effects of cheaper \"capital\" (AI). Whether AI substitutes for or complements labour depends on σ by task. Job polarisation.\n- **Exam use:** substitution vs complementarity between capital and labour. Dr Lai's lecture uses **Autor, Levy and Murnane (2003)**: computers replace routine tasks and complement non-routine ones; AI is the same question for cognitive tasks. (Under the old setter, the elasticity of substitution was asked almost every year; it is not in the 2026 ECU22011 lecture list.)"
   },
   {
    "id": "mup",
@@ -54,7 +54,7 @@ export default {
   {
    "id": "competition",
    "title": "Competition and platforms",
-   "md": "- **Fact:** the EU applied Digital Markets Act duties to AWS and Azure (about 60% of the EU cloud market) in 2026; US juries found Meta and Google negligent in the design of their platforms (March 2026). (Business P1 notes, Chapters 4–5.)\n- **Theory:** monopoly and network effects; natural-monopoly-like scale economies in cloud computing; regulation vs competition law."
+   "md": "- **Fact:** the EU applied Digital Markets Act duties to AWS and Azure (about 60% of the EU cloud market) in 2026; US juries found Meta and Google negligent in the design of their platforms (March 2026). (Business Paper 1, Topics 5 and 7.)\n- **Theory:** monopoly and network effects; natural-monopoly-like scale economies in cloud computing; regulation vs competition law. Dr Lai's monopoly lecture asks \"Monopoly: good or bad?\" (DWL vs innovation incentives) and pictures Meta's antitrust win."
   }
  ]
 };

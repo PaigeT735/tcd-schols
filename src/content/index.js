@@ -18,6 +18,7 @@ import p2notes570 from './business-p2/buu11570.js';
 import p2notes580 from './business-p2/buu11580.js';
 
 import mockSections from './business-p2-mock/index.js';
+import { ECON_P1, ECON_P4, ECON_SHARED } from './econ-index.js';
 
 export const SITE = { title: 'Schols Revision' };
 
@@ -62,16 +63,22 @@ export const SUBJECTS = [
       {
         id: 'p1',
         label: 'Paper 1',
-        title: 'Economics Paper 1',
-        empty: 'No Economics Paper 1 papers yet. Send them over and each sitting will appear as a tab here.',
-        sittings: [],
+        title: 'Economics Paper 1: Intermediate Microeconomics (XSCH3420)',
+        sittings: ECON_P1,
       },
       {
         id: 'p4',
         label: 'Paper 4',
-        title: 'Economics Paper 4',
-        empty: 'No Economics Paper 4 papers yet. Send them over and each sitting will appear as a tab here.',
-        sittings: [],
+        title: 'Economics Paper 4: Quantitative Methods (XSCH3423)',
+        empty: 'Economics Paper 4 is being built.',
+        sittings: ECON_P4,
+      },
+      {
+        id: 'shared',
+        label: 'Shared resources',
+        title: 'Economics: shared resources for Papers 1 and 4',
+        empty: 'Shared resources are being built.',
+        sittings: ECON_SHARED,
       },
     ],
   },

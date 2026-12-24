@@ -9,7 +9,31 @@
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
+/* ---- Maths: $inline$, $$display$$ (KaTeX, vendored in assets/vendor/katex); \$ is a literal dollar ---- */
+const MATH = [];
+const TOK = /\u0000(\d+)\u0000/g;
+function renderTex(tex, display) {
+  const k = typeof window !== 'undefined' ? window.katex : null;
+  if (k) {
+    try { return k.renderToString(tex, { displayMode: display, throwOnError: false, strict: 'ignore', output: 'html' }); } catch (e) { /* fall through */ }
+  }
+  return `<code class="tex">${esc(tex)}</code>`;
+}
+/* Maths is switched on per subject (Economics); elsewhere "$" is always a currency sign. */
+let MATH_ON = true;
+export function setMath(on) { MATH_ON = !!on; }
+function tokenize(text) {
+  if (!MATH_ON || !/\$/.test(text)) return text;
+  const push = (html) => `\u0000${MATH.push(html) - 1}\u0000`;
+  return text
+    .replace(/\\\$/g, () => push('$'))
+    .replace(/\$\$([\s\S]+?)\$\$/g, (_, t) => push(`<span class="math-display">${renderTex(t.trim(), true)}</span>`))
+    .replace(/\$([^$\n]+?)\$/g, (_, t) => push(renderTex(t.trim(), false)));
+}
+const untoken = (s) => s.replace(TOK, (_, n) => MATH[+n] ?? '');
+
 export function inline(text) {
+  text = tokenize(String(text ?? ''));
   let s = esc(text);
   s = s.replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
   // bold may contain *italic* runs (e.g. **Author, *Title* (2007)**)
@@ -17,7 +41,7 @@ export function inline(text) {
   s = s.replace(/_\((Source[^)]*)\)_/g, '<span class="src">($1)</span>');
   s = s.replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?!\*)/g, '$1<em>$2</em>');
   s = s.replace(/(^|[\s(])_([^_\s][^_]*?)_(?=[\s.,;:)!?]|$)/g, '$1<em>$2</em>');
-  return s;
+  return untoken(s);
 }
 
 const LIST_RE = /^(\s*)([-*•]|\d+[.)])\s+(.*)$/;
@@ -77,10 +101,10 @@ function renderStats(lines) {
 }
 
 export function md(src = '') {
-  const lines = String(src).replace(/\r/g, '').split('\n');
+  const lines = tokenize(String(src).replace(/\r/g, '')).split('\n');
   let html = '';
   let i = 0;
-  const isBlockStart = (l) => /^#{2,5}\s/.test(l) || LIST_RE.test(l) || /^\s*\|/.test(l) || /^>/.test(l) || /^!stat\s/.test(l) || /^---\s*$/.test(l);
+  const isBlockStart = (l) => /^#{2,5}\s/.test(l) || LIST_RE.test(l) || /^\s*\|/.test(l) || /^>/.test(l) || /^!stat\s/.test(l) || /^!fig\s/.test(l) || /^---\s*$/.test(l);
   while (i < lines.length) {
     const line = lines[i];
     if (!line.trim()) { i++; continue; }
@@ -91,6 +115,12 @@ export function md(src = '') {
       i++;
     } else if (/^---\s*$/.test(line)) {
       html += '<hr>';
+      i++;
+    } else if (/^!fig\s/.test(line)) {
+      // !fig name | caption  ->  assets/fig/name.svg
+      const [name, ...cap] = line.replace(/^!fig\s+/, '').split('|');
+      const caption = cap.join('|').trim();
+      html += `<figure class="fig"><img src="assets/fig/${name.trim()}.svg" alt="${esc(caption.replace(/\u0000\d+\u0000/g, '').replace(/[*_]/g, ''))}" loading="lazy">${caption ? `<figcaption>${inline(caption)}</figcaption>` : ''}</figure>`;
       i++;
     } else if (/^!stat\s/.test(line)) {
       const block = [];
@@ -121,16 +151,21 @@ export function md(src = '') {
     } else {
       const block = [];
       while (i < lines.length && lines[i].trim() && !isBlockStart(lines[i])) block.push(lines[i++].trim());
-      html += `<p>${inline(block.join(' '))}</p>`;
+      const para = block.join(' ');
+      // a paragraph that is only display maths renders without a <p> wrapper
+      html += /^\u0000\d+\u0000$/.test(para) ? `<div class="math-block">${untoken(para)}</div>` : `<p>${inline(para)}</p>`;
     }
   }
-  return html;
+  return untoken(html);
 }
 
 /** Plain text for search indexing. */
 export function plain(src = '') {
   return String(src)
     .replace(/^!stat\s+/gm, '')
+    .replace(/^!fig\s+[^|]*\|?/gm, '')
+    .replace(/\\(frac|dfrac|tfrac|sqrt|left|right|begin|end|bmatrix|quad|qquad|cdot|text|mathbf|operatorname\*?)/g, ' ')
+    .replace(/[$\\{}^]/g, ' ')
     .replace(/[#*_>|]/g, ' ')
     .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
     .replace(/\s+/g, ' ')

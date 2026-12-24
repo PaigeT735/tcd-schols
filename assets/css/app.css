@@ -382,3 +382,20 @@ html[data-focus='true'] .hero { display: none; }
 html[data-focus='true'] .shell,
 html[data-focus='true'] .shell[data-collapsed='true'] { grid-template-columns: minmax(0, 1fr); }
 html[data-focus='true'] .page { padding-top: 56px; }
+
+/* ---- Maths (KaTeX) and figures ---- */
+.md .math-block, .md .math-display { display: block; overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+.md .math-block { margin: 12px 0; }
+.md li .math-display { margin: 6px 0; }
+.md .katex { font-size: 1.04em; }
+.md .katex-display { margin: 0.6em 0; }
+.md code.tex { font-size: 0.88em; padding: 1px 4px; border-radius: 4px; background: var(--surface-2); }
+.qcard__title .katex, h1 .katex { font-size: 0.95em; }
+.md figure.fig { margin: 18px 0; padding: 14px; border-radius: 8px; background: var(--surface-2); text-align: center; }
+.md figure.fig img { max-width: min(100%, 560px); height: auto; display: block; margin: 0 auto; }
+[data-theme='dark'] .md figure.fig img { filter: invert(0.88) hue-rotate(180deg); }
+.md figure.fig figcaption { margin-top: 8px; font-size: 0.86rem; color: var(--ink-3); }
+.badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.74rem; font-weight: 600; letter-spacing: 0.02em; vertical-align: middle; }
+.badge--orig { background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); }
+.badge--ai { background: color-mix(in srgb, #bf5468 14%, transparent); color: #bf5468; }
+.badge--recon { background: color-mix(in srgb, #9a7413 16%, transparent); color: #9a7413; }

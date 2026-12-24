@@ -1,5 +1,5 @@
 import { SUBJECTS, SITE } from './content/index.js';
-import { md, plain, inline } from './lib/md.js';
+import { md, plain, inline, setMath } from './lib/md.js';
 
 /* ==========================================================================
    Helpers
@@ -54,7 +54,7 @@ function renderSidebar(route) {
           ${s.papers.map((p) => {
             const n = p.sittings.filter((x) => x.kind === 'paper' || x.kind === 'mock').length;
             const notes = p.sittings.filter((x) => x.kind === 'notes').length;
-            const count = n ? `${n} paper${n > 1 ? 's' : ''}` : notes ? `${notes} sections` : 'empty';
+            const count = n ? `${n} paper${n > 1 ? 's' : ''}` : notes > 1 && notes === p.sittings.length ? `${notes} sections` : p.sittings.length ? `${p.sittings.length} tab${p.sittings.length > 1 ? 's' : ''}` : 'empty';
             return `<li><a class="side__paper" href="${href(s, p, p.sittings[0])}" ${active && p === route.paper ? 'aria-current="page"' : ''}>${p.label}<span class="side__paper-count">${count}</span></a></li>`;
           }).join('')}
         </ul></div>
@@ -113,7 +113,8 @@ function questionCard(route, q) {
   const { subject, paper, sitting } = route;
   const id = `${sitting.id}-${q.id}`;
   const views = [
-    ['plan', 'Essay plan', q.plan],
+    ['plan', q.planLabel ?? sitting.planLabel ?? 'Essay plan', q.plan],
+    ['why', sitting.whyLabel ?? 'Why this is predicted', q.why],
     ['evidence', 'Evidence bank', q.evidence],
   ].filter(([, , body]) => body);
   return `<article class="qcard glass" id="${id}" data-open="false">
@@ -121,6 +122,7 @@ function questionCard(route, q) {
       <div class="qcard__meta">
         <span class="qcard__num">${q.label ?? `Question ${q.n}`}</span>
         ${q.paraphrased ? '<span class="note-inline">wording paraphrased</span>' : ''}
+        ${q.badge ?? sitting.badge ? `<span class="badge badge--${(q.badge ?? sitting.badge).kind}">${inline((q.badge ?? sitting.badge).text)}</span>` : ''}
         <a class="qcard__link" href="${href(subject, paper, sitting, q.id)}" data-copy>${icons.link}Link</a>
       </div>
       <h2 class="qcard__title">${inline(q.title)}</h2>
@@ -128,7 +130,7 @@ function questionCard(route, q) {
       ${q.tags?.length ? `<p class="qcard__tags">${q.tags.map((t) => inline(t)).join(', ')}</p>` : ''}
     </div>
     <button class="toggle" type="button" data-toggle aria-expanded="false" aria-controls="${id}-body">
-      <span data-toggle-label>Show essay plan</span><span class="toggle__hint">${views.map((v) => v[1].toLowerCase()).join(' · ')}</span><span class="toggle__chev">${icons.down}</span>
+      <span data-toggle-label>Show ${(views[0]?.[1] ?? 'essay plan').toLowerCase()}</span><span class="toggle__hint">${views.map((v) => v[1].toLowerCase()).join(' · ')}</span><span class="toggle__chev">${icons.down}</span>
     </button>
     <div class="qcard__body" id="${id}-body"><div class="qcard__inner"><div class="qcard__content">
       ${views.length > 1 ? `<div class="atabs" role="tablist">${views.map(([k, label], i) => `<button class="atab" type="button" role="tab" data-atab="${k}" aria-selected="${i === 0}">${label}</button>`).join('')}</div>` : ''}
@@ -153,6 +155,7 @@ function topicCard(route, group, t) {
 }
 
 function renderPage(route) {
+  setMath(route.subject?.id === 'econ');
   const page = $('#page');
   const { paper, sitting } = route;
   if (!sitting) {

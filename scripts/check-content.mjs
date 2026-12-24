@@ -5,7 +5,7 @@ const { md } = await import('../src/lib/md.js');
 let n=0, words=0;
 for (const s of SUBJECTS) for (const p of s.papers) for (const t of p.sittings) {
   for (const q of t.questions ?? []) { for (const k of ['prompt','plan','evidence']) { if (q[k]) { md(q[k]); words += q[k].split(/\s+/).length; } } n++;
-    for (const sec of ['## Introduction','## Main point 1','## Main point 2','## Main point 3','## Conclusion']) if (!q.plan.includes(sec)) console.log('MISSING', t.id, q.id, sec);
+    if (!t.freeform) for (const sec of ['## Introduction','## Main point 1','## Main point 2','## Main point 3','## Conclusion']) if (!q.plan.includes(sec)) console.log('MISSING', t.id, q.id, sec);
     if (/\$\{/.test(q.plan)) console.log('interp', t.id, q.id);
   }
   for (const x of t.sections ?? []) { md(x.md); words += x.md.split(/\s+/).length; }

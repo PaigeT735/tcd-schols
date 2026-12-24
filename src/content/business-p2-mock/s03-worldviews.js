@@ -137,18 +137,24 @@ export default {
 #### 2. Weak or strong sustainability?
 - **Weak:** flexible, growth-compatible, allows trade-offs.
 - **Strong:** some losses (species, climate stability) cannot be compensated by more machines or money.
-- **Judgement:** planetary boundaries are an argument for strong sustainability on critical systems.
+
+> [!judge] Judgement
+> Planetary boundaries are an argument for strong sustainability on critical systems.
 
 #### 3. Who should pay?
 - **Polluter pays:** historical responsibility (US, EU).
 - **Ability to pay:** the wealthy anywhere, including rich elites in developing countries.
 - **Beneficiary pays:** today's rich benefit from past emissions even if they did not emit them.
-- **Judgement:** a mix; COP finance negotiations combine all three.
+
+> [!judge] Judgement
+> A mix; COP finance negotiations combine all three.
 
 #### 4. What do we owe future generations?
 - **Strong duties:** Rawls, Jonas, Brundtland; courts increasingly agree.
 - **Sceptics:** future people may be richer and better able to cope (the logic of higher discount rates); we cannot know their preferences.
-- **Judgement:** irreversibility (extinctions, tipping points) makes the "they will be richer" argument weak.
+
+> [!judge] Judgement
+> Irreversibility (extinctions, tipping points) makes the "they will be richer" argument weak.
 
 #### 5. Does procedural justice slow the transition?
 - **Yes:** consultation and objections delay wind farms and grids (Irish planning delays).

@@ -149,32 +149,43 @@ export default {
       md: `#### 1. Can the future be forecast?
 - **No:** complex systems are non-linear; Tetlock's experts barely beat chance; black swans (Taleb, 2007).
 - **Partly:** physical systems (climate) are more predictable than social ones; "grey rhinos" (Wucker, 2016), highly probable and visible threats such as climate change, are ignored, not unforeseeable.
-- **Judgement:** forecast the physics, explore the society: use scenarios.
+
+> [!judge] Judgement
+> Forecast the physics, explore the society: use scenarios.
 
 #### 2. Was *Limits to Growth* right?
 - **Yes:** data track the business-as-usual run; planetary boundaries breached.
 - **No:** prices and substitution avoided the predicted resource exhaustion; famines did not follow population growth as feared.
-- **Judgement:** wrong on timing and some resources, right on the logic of exponential growth in a finite system.
+
+> [!judge] Judgement
+> Wrong on timing and some resources, right on the logic of exponential growth in a finite system.
 
 #### 3. Does systems thinking help managers act, or paralyse them?
 - **For:** avoids fixes that fail; finds high leverage.
 - **Against:** "everything is connected" can become an excuse for doing nothing; maps can be subjective.
-- **Judgement:** use it to choose interventions, not to postpone them.
+
+> [!judge] Judgement
+> Use it to choose interventions, not to postpone them.
 
 #### 4. Are tipping-point warnings alarmist?
 - **For caution:** uncertainty about thresholds is large; fear can produce fatalism.
 - **For warnings:** irreversibility makes precaution rational (section 11); coral reefs show it is already happening.
-- **Judgement:** communicate tipping points with positive tipping points (what can be triggered for good).
+
+> [!judge] Judgement
+> Communicate tipping points with positive tipping points (what can be triggered for good).
 
 #### 5. Paradigm change or incremental change?
 - **Meadows:** paradigms are the strongest lever.
 - **Pragmatists:** paradigms shift slowly; parameters can tip systems if large enough (Norway's EV taxes: over **80%** of new cars electric).
-- **Judgement:** combine: parameters that move rules and norms.`,
+
+> [!judge] Judgement
+> Combine: parameters that move rules and norms.`,
     },
     {
       id: 'business',
       title: 'What systems and futures thinking means for managers',
       md: `- **Map before you act:** causal-loop diagrams reveal side-effects (a discount that raises sales but trains customers to wait for discounts).
+
 - **Measure stocks, not just flows:** total emissions, natural capital, trust; not just quarterly changes.
 - **Design for resilience, not only efficiency:** slack, buffers, redundancy and diversified suppliers; "just-in-time" became "just-in-case" after COVID and the 2026 energy shock.
 - **Use scenarios:** test strategy against several futures; Shell's approach; TCFD and IFRS S2 scenario analysis.

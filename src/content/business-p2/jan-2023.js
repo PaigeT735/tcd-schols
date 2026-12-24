@@ -33,7 +33,9 @@ Compare it with 2022: "what is management?" became "how has it informed another 
   - **Where useful:** crises, negotiation, hiring conversations, interpersonal conflict, fast-moving markets.
   - **Example:** an operations manager facing a sudden supply failure picks the most reliable alternative supplier from years of experience; waiting for perfect data would cost more.
 - **Counter-argument:** experience misleads when a new situation only looks like an old one.
-- **Judgement:** intuition is strongest with relevant experience, repeated feedback and a fairly stable environment.
+
+> [!judge] Judgement
+> Intuition is strongest with relevant experience, repeated feedback and a fairly stable environment.
 
 ## Main point 2 — Why intuition leads managers astray
 - **Claim:** gut feeling is where systematic bias enters.
@@ -43,7 +45,9 @@ Compare it with 2022: "what is management?" became "how has it informed another 
   - **Groupthink (Janis, 1972):** a team of confident intuitions reinforces itself.
   - **Example:** Kodak's leaders believed customers would always want prints, despite having invented the digital camera in 1975; Kodak filed for bankruptcy in 2012.
 - **Counter-argument:** analysis is not automatically objective either: Coca-Cola's **New Coke** (1985) followed about **200,000** taste tests, yet missed customers' emotional attachment; it was withdrawn within three months.
-- **Judgement:** the problem is not intuition but **untested** intuition.
+
+> [!judge] Judgement
+> The problem is not intuition but **untested** intuition.
 
 ## Main point 3 — Combining intuition with evidence
 - **Claim:** organisations should design decisions so intuition proposes and evidence disposes.
@@ -53,7 +57,9 @@ Compare it with 2022: "what is management?" became "how has it informed another 
   - **Test, don't argue:** pilots, A/B tests, scenario analysis.
   - **Example:** a manager sure a product will succeed runs a limited launch before committing the full budget.
 - **Counter-argument:** too much analysis causes "paralysis by analysis" and missed windows.
-- **Judgement:** the aim is calibrated intuition, not its elimination.
+
+> [!judge] Judgement
+> The aim is calibrated intuition, not its elimination.
 
 ## Conclusion
 - **Answer:** Mintzberg is right that intuition is central to real managerial work; it brings speed and pattern recognition.
@@ -159,7 +165,9 @@ Compare it with 2022: "what is management?" became "how has it informed another 
   - **D'Aveni (1994):** hypercompetition: advantages are short-lived.
   - **Downes and Nunes (2013):** "big bang disruption" can arrive from outside the industry, better and cheaper at once.
 - **Counter-argument:** the analysis can be repeated over time; McGahan (2004) shows industries change in recognisable patterns.
-- **Judgement:** useful for diagnosing pressures now, not for predicting them.
+
+> [!judge] Judgement
+> Useful for diagnosing pressures now, not for predicting them.
 
 ## Main point 2 — It underplays cooperation, complements and platforms
 - **Claim:** value is often created together, not only fought over.
@@ -168,7 +176,9 @@ Compare it with 2022: "what is management?" became "how has it informed another 
   - **Van Alstyne, Parker and Choudary (HBR, 2016):** in platform businesses, value comes from orchestrating outside participants, so "buyers" and "suppliers" can be the same people.
   - **Government:** regulation shapes all five forces; some writers treat it as a sixth force.
 - **Counter-argument:** Porter (2008) argues complements and government act *through* the five forces.
-- **Judgement:** modern strategy needs both competition and collaboration lenses.
+
+> [!judge] Judgement
+> Modern strategy needs both competition and collaboration lenses.
 
 ## Main point 3 — It overlooks internal resources, and wider stakeholders
 - **Claim:** firms in the same industry earn very different profits, so the inside matters more.
@@ -177,7 +187,9 @@ Compare it with 2022: "what is management?" became "how has it informed another 
   - **Example:** Amazon's logistics and data, or Ryanair's cost discipline, explain more than retail or airline structure.
   - **Wider critique:** the model assumes profit maximisation and treats society and nature as background. Freeman's stakeholder theory and Hart's natural-resource-based view fill that gap. Fast fashion can look strategically attractive while imposing large externalities.
 - **Counter-argument:** Porter was answering a narrower question: what drives industry profitability.
-- **Judgement:** combine outside-in (Porter) with inside-out (RBV) and stakeholder views.
+
+> [!judge] Judgement
+> Combine outside-in (Porter) with inside-out (RBV) and stakeholder views.
 
 ## Conclusion
 - **Answer:** my critique is that Five Forces is a powerful diagnostic that becomes dangerous when used alone.
@@ -239,7 +251,9 @@ Compare it with 2022: "what is management?" became "how has it informed another 
 - **Example:** choosing between suppliers during a disruption requires comparing cost, lead time, reliability and risk, which management theory alone does not provide.
 - **Bounded rationality (Simon):** even with data, managers cannot foresee every disruption, as COVID-19 supply-chain shocks and the 2026 Hormuz oil shock showed.
 - **Critical point:** Fundamentals was most useful for the "people and organisation" half of the module and least useful for the calculations.
-- **Judgement:** management theory frames the problem; operations techniques solve it.
+
+> [!judge] Judgement
+> Management theory frames the problem; operations techniques solve it.
 
 ## Conclusion
 - **Answer:** Fundamentals of Management has been highly applicable as a foundation, especially for understanding coordination, structure and the human side of operations.
@@ -284,7 +298,9 @@ Compare it with 2022: "what is management?" became "how has it informed another 
   - **Porter and van der Linde (1995):** regulation and efficiency can drive innovation.
   - **Disclosure:** the TCFD (2017) framework, now built into the ISSB's IFRS S2 (2023), makes boards assess climate risk.
 - **Limit:** capital costs, and relative improvement can hide absolute growth (rebound).
-- **Judgement:** most feasible, but must be measured in absolute emissions.
+
+> [!judge] Judgement
+> Most feasible, but must be measured in absolute emissions.
 
 ## Main point 2 — Feasible but harder: supply chains and circular models
 - **Why harder:** most emissions lie outside the firm's walls.
@@ -294,14 +310,18 @@ Compare it with 2022: "what is management?" became "how has it informed another 
   - **Science Based Targets initiative:** sets 1.5°C-aligned targets including Scope 3.
 - **Difficulty:** limited influence over thousands of suppliers, poor data, consumer habits.
 - **Counter-argument:** long-term contracts, supplier finance and collaboration increase influence.
-- **Judgement:** essential but slow; requires sustained investment and cooperation.
+
+> [!judge] Judgement
+> Essential but slow; requires sustained investment and cooperation.
 
 ## Main point 3 — Least feasible now: offsets and future removals instead of cuts
 - **Offsets:** cheap and quick, but questions of additionality, permanence and verification, as the Verra investigation showed. The EU's Empowering Consumers Directive bans claims of climate neutrality based on offsets from **27 September 2026**.
 - **Carbon capture and direct air capture:** costly (direct air capture costs hundreds of dollars per tonne), energy-hungry and small-scale so far.
 - **Hard-to-abate sectors:** aviation, cement and steel may genuinely need removals; sustainable aviation fuel is about **2%** of EU jet fuel by mandate in 2025, rising to **70%** by 2050 (ReFuelEU).
 - **Counter-argument:** dismissing new technology could starve it of investment.
-- **Judgement:** removals should complement deep cuts, never replace them.
+
+> [!judge] Judgement
+> Removals should complement deep cuts, never replace them.
 
 ## Conclusion
 - **Ranking:** efficiency and renewables (high); adaptation planning (high to medium); supply-chain and circular change (medium); carbon capture (low to medium for now); offsetting instead of cutting (low).

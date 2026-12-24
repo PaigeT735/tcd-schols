@@ -36,7 +36,9 @@ Sustainability is no longer one question among five: it runs through ecological 
 - **That "rational economic man" is human nature;** that markets self-correct; that inequality will trickle down; that growth will clean up the environment later (the environmental Kuznets curve).
 - **Roots:** Meadows et al., *Limits to Growth* (1972); Daly's steady-state economics; Rockström et al.'s planetary boundaries (2009).
 - **Counter-argument:** GDP still measures output, jobs and tax capacity; nobody seriously uses it alone.
-- **Judgement:** the shift is in the **goal**, not the abolition of GDP.
+
+> [!judge] Judgement
+> The shift is in the **goal**, not the abolition of GDP.
 
 ## Main point 2 — The transformations it proposes
 - **Raworth's seven ways to think:** change the goal; see the big picture; nurture human nature; get savvy with systems; design to distribute; create to regenerate; be agnostic about growth.
@@ -45,14 +47,18 @@ Sustainability is no longer one question among five: it runs through ecological 
 - **Commons:** Ostrom (Nobel, 2009) shows communities can govern shared resources without privatisation or state control.
 - **Business:** Patagonia (Worn Wear repairs and resale; owned since 2022 by a trust and non-profit), B Corps, steward ownership.
 - **Counter-argument:** markets and technology are powerful decarbonisation tools; solar costs fell about 90% in a decade.
-- **Judgement:** the problem is not markets but assuming they deliver good outcomes without direction.
+
+> [!judge] Judgement
+> The problem is not markets but assuming they deliver good outcomes without direction.
 
 ## Main point 3 — How far does it change practice? A critical view
 - **Evidence of the challenge:** O'Neill et al. (*Nature Sustainability*, 2018) found **no country** meets its citizens' basic needs within a sustainable level of resource use; rich countries overshoot, poor ones fall short.
 - **Strengths:** a simple visual that unites social and ecological goals; adopted by cities (Amsterdam, Brussels, Copenhagen) and used in teaching and some firms.
 - **Weaknesses:** "growth agnosticism" pleases neither green-growth advocates nor degrowth scholars; it offers few concrete instruments; competitive and political pressure limits voluntary adoption; city adoption has been patchy in delivery.
 - **What would make it real:** regulation, carbon pricing, new indicators, public investment and changed corporate purpose.
-- **Judgement:** a paradigm shift in **what we ask**, still only a partial shift in **what we do**.
+
+> [!judge] Judgement
+> A paradigm shift in **what we ask**, still only a partial shift in **what we do**.
 
 ## Conclusion
 - **Answer:** the Doughnut is a paradigm shift because it changes the question from "how much can we grow?" to "how can we thrive within limits?"
@@ -179,7 +185,9 @@ Sustainability is no longer one question among five: it runs through ecological 
 - **Inside organisations:** frame sustainability as a shared operational goal with measurable targets, not a CSR side project.
 - **Counter-framing the 2026 backlash:** the EU called Omnibus I "simplification"; critics called it "deregulation". Whoever wins the frame shapes what seems possible.
 - **Risks:** positive framing can become spin (greenwashing) if it hides trade-offs. The EU now bans unsubstantiated generic green claims from **27 September 2026**.
-- **Judgement:** positive framing works when it is honest about costs, gives affected groups a voice and is tied to real change.
+
+> [!judge] Judgement
+> Positive framing works when it is honest about costs, gives affected groups a voice and is tied to real change.
 
 ## Conclusion
 - **Answer:** yes, framing can catalyse change, but it is a tool, not a virtue.
@@ -237,14 +245,18 @@ Sustainability is no longer one question among five: it runs through ecological 
 - **Fossil resilience:** governments that respond to energy shocks with new fossil infrastructure gain short-term security but lock in emissions.
 - **Maladaptation (Barnett and O'Neill, 2010):** increases emissions, burdens the vulnerable, has high opportunity cost, reduces incentives to adapt, or creates path dependency.
 - **Counter-argument:** where lives are at risk now, adaptation must come first even if it emits.
-- **Judgement:** trade-offs should be evaluated, not hidden; design adaptation to minimise emissions.
+
+> [!judge] Judgement
+> Trade-offs should be evaluated, not hidden; design adaptation to minimise emissions.
 
 ## Main point 3 — National policy, finance and fairness
 - **Competing budgets:** Ireland must fund renewables, retrofits and transport while expanding flood relief (OPW schemes), grid resilience and heat planning.
 - **Global justice:** UNEP's Adaptation Gap Report (2025) estimates developing countries need roughly **$310–365 billion** a year by 2035, many times current flows; COP30 agreed to triple adaptation finance by 2035, and COP31 drafts kept that goal but argued over the baseline.
 - **Distribution:** low-income households are least able to insulate, cool or insure; carbon taxes can be regressive. Ireland ring-fences carbon-tax revenue for welfare, retrofits and farmers.
 - **Insurance retreat:** as risks rise, cover becomes unaffordable, shifting costs to the state.
-- **Judgement:** policy is durable only when it protects vulnerable groups and shares costs fairly.
+
+> [!judge] Judgement
+> Policy is durable only when it protects vulnerable groups and shares costs fairly.
 
 ## Conclusion
 - **Answer:** largely complementary, sometimes conflicting; harmony must be designed.
@@ -296,7 +308,9 @@ Sustainability is no longer one question among five: it runs through ecological 
 - **Social loafing:** in group assignments some maximise grades, others minimise effort.
 - **Strong identity can backfire:** groupthink, exclusion of outsiders, or pressure to overwork for "the mission" (purpose exploited).
 - **Counter-argument:** individual competition can raise effort and accountability.
-- **Judgement:** balance individual rewards with team goals; reward cooperation, not just output.
+
+> [!judge] Judgement
+> Balance individual rewards with team goals; reward cooperation, not just output.
 
 ## Main point 3 — Shared purpose and environmentally sustainable behaviour
 - **SDT applied:**
@@ -307,7 +321,9 @@ Sustainability is no longer one question among five: it runs through ecological 
 - **Social norms work:** Opower's home energy reports, which compared households with neighbours, cut energy use by about **2%** on average (Allcott, 2011), cheaply and at scale.
 - **Examples:** Patagonia's purpose ("we're in business to save our home planet"); Interface staff driving Mission Zero; office teams monitoring energy dashboards; cycle-to-work and car-sharing challenges that are cooperative, not purely competitive.
 - **Counter-argument:** sustainability should not depend on enthusiasm; it needs infrastructure, budgets and policy from management.
-- **Judgement:** shared purpose motivates when it is genuine, inclusive and backed by real authority and resources.
+
+> [!judge] Judgement
+> Shared purpose motivates when it is genuine, inclusive and backed by real authority and resources.
 
 ## Conclusion
 - **Answer:** individual and group motivation interact through needs and identity; they conflict when incentives pit people against the team.
@@ -351,7 +367,9 @@ Sustainability is no longer one question among five: it runs through ecological 
   - **Buyers:** customers and corporate purchasers demand low-carbon products and data.
   - **Substitutes:** heat pumps for gas boilers, rail for short flights, plant proteins for meat.
   - **Rivalry:** firms compete on emissions, efficiency and credibility.
-- **Judgement:** it is a good tool for seeing how sustainability changes competitive dynamics.
+
+> [!judge] Judgement
+> It is a good tool for seeing how sustainability changes competitive dynamics.
 
 ## Main point 2 — Why it is insufficient, and what the NRBV adds
 - **Limits of Five Forces:** it asks where profit can be captured, not what damage is done; biodiversity loss, water pollution, carbon and labour conditions sit outside the model.
@@ -374,7 +392,9 @@ Sustainability is no longer one question among five: it runs through ecological 
 - **Extra considerations:** regulators, communities, NGOs, investors, physical and transition climate risks (TCFD).
 - **Porter and Kramer's shared value (2011)** is Porter's own attempt to integrate society.
 - **Counter-argument:** adding too much destroys the model's simplicity.
-- **Judgement:** keep Five Forces focused and pair it with NRBV, stakeholder theory and life-cycle assessment.
+
+> [!judge] Judgement
+> Keep Five Forces focused and pair it with NRBV, stakeholder theory and life-cycle assessment.
 
 ## Conclusion
 - **Answer:** not outdated, but no longer sufficient alone.
@@ -441,7 +461,9 @@ Sustainability is no longer one question among five: it runs through ecological 
 - **Hiring speed:** new managers may not share norms.
 - **Experiments that struggled:** after Zappos moved to holacracy (from 2014), about one in seven staff took a buy-out rather than work under it (2015).
 - **Sustainability twist:** a separate sustainability team is differentiation; integration requires shared KPIs, cross-functional teams and executive pay linked to targets.
-- **Judgement:** formalise enough to coordinate, not so much that you kill the flexibility that created growth.
+
+> [!judge] Judgement
+> Formalise enough to coordinate, not so much that you kill the flexibility that created growth.
 
 ## Conclusion
 - **Answer:** the optimal structure changes as complexity grows; differentiation must rise with specialisation, and integration mechanisms must rise with it.
@@ -509,7 +531,9 @@ Sustainability is no longer one question among five: it runs through ecological 
 - **Worker voice:** grievance channels, unions.
 - **Regulation:** EU due diligence (CSDDD), now narrowed by **Omnibus I** to firms with **5,000+** employees and **€1.5bn+** turnover from 2029; Germany's Supply Chain Act; the EU Forced Labour Regulation.
 - **Counter-argument:** costs rise, monitoring thousands of suppliers is hard, and withdrawal can harm workers.
-- **Judgement:** responsibility cannot stop at the factory gate of the brand's own offices.
+
+> [!judge] Judgement
+> Responsibility cannot stop at the factory gate of the brand's own offices.
 
 ## Conclusion
 - **Answer:** firms expand gradually or rapidly to exploit ownership and location advantages, configuring between global integration and local responsiveness.

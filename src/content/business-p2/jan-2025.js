@@ -31,7 +31,9 @@ export default {
 - **The contested root:** plantation owners in the Caribbean and US South used detailed record-keeping, labour quotas and depreciation of enslaved people as assets (Rosenthal, *Accounting for Slavery*, 2018). Cooke (2003) argues management studies "denied" this history.
 - **Classical management:** Taylor (1911): at Bethlehem Steel, a loader's output allegedly rose from about **12.5 to 47.5 tons** of pig iron a day; Fayol (1916); Weber (1922).
 - **Professionalisation:** Wharton (1881) and Harvard's MBA (1908) made management a subject.
-- **Judgement:** management's origins lie in coordination **and** control of labour, which matters for how we judge it.
+
+> [!judge] Judgement
+> Management's origins lie in coordination **and** control of labour, which matters for how we judge it.
 
 ## Main point 2 — Has it produced a coherent body of knowledge?
 - **For:** established frameworks for structure, strategy, motivation, leadership and decision-making; systematic research; the World Management Survey shows management practices predict productivity across thousands of firms (Bloom and Van Reenen).
@@ -41,7 +43,9 @@ export default {
   - Contingency theory (Burns and Stalker, 1961; Lawrence and Lorsch, 1967) admits there is no one best way, which is itself a sign there is no universal science.
   - **Replication problems:** the Hawthorne findings have been reinterpreted; McKinsey's diversity–profit link failed to replicate (Green and Hand, 2024).
 - **Counter-argument:** a coherent discipline does not need one theory; medicine and economics are also plural.
-- **Judgement:** management is a substantial body of complementary and competing perspectives, not a unified science.
+
+> [!judge] Judgement
+> Management is a substantial body of complementary and competing perspectives, not a unified science.
 
 ## Main point 3 — Has it solved the problems it was created to address?
 - **Successes:** huge productivity gains; coordination of global firms; quality control (Deming, Toyota); planning and accounting systems.
@@ -52,7 +56,9 @@ export default {
   - **Externalities:** environmental costs of production were never part of the original problem definition.
   - **Engagement:** Gallup finds only **20%** of employees worldwide were engaged in 2025.
 - **Counter-argument:** it is unfair to judge management for problems that law, politics and economics also shape.
-- **Judgement:** management improved coordination, but did not resolve the tensions between efficiency, power, wellbeing and social responsibility; often it relocated them.
+
+> [!judge] Judgement
+> Management improved coordination, but did not resolve the tensions between efficiency, power, wellbeing and social responsibility; often it relocated them.
 
 ## Conclusion
 - **Answer:** management's origins are plural and partly uncomfortable; its knowledge is extensive but fragmented; its success is real but incomplete.
@@ -94,7 +100,9 @@ export default {
 - **Cars:** engines became more efficient, but SUVs took about **half** of new car sales by 2023 (IEA), absorbing the gains.
 - **Computing:** cheaper computation fuels AI, cloud and streaming, so total electricity rises (Google; Irish data centres; EirGrid expects up to **30%** of demand by 2030).
 - **Counter-argument:** without efficiency, damage would be even greater.
-- **Judgement:** measure absolute resource use and emissions, not just efficiency ratios.
+
+> [!judge] Judgement
+> Measure absolute resource use and emissions, not just efficiency ratios.
 
 ## Main point 2 — Efficiency in the service of growth
 - **Claim:** efficiency usually lowers costs to sell more, not to use less.
@@ -105,7 +113,9 @@ export default {
   - **Jackson, *Prosperity Without Growth* (2009); Raworth (2017).**
 - **Decoupling evidence:** Haberl et al.'s 2020 review of 835 studies found absolute decoupling rare and too slow; Vogel and Hickel (2023) found decoupling rich countries would need about **220 years** to cut emissions by 95% at current rates.
 - **Counter-argument:** growth funds clean technology; some countries have absolutely decoupled CO2.
-- **Judgement:** the issue is not growth itself but whether it allows absolute reductions fast enough.
+
+> [!judge] Judgement
+> The issue is not growth itself but whether it allows absolute reductions fast enough.
 
 ## Main point 3 — The illusion of sustainability and shifted costs
 - **Measurable efficiency is easy to report,** so it crowds out harder questions about products and business models.
@@ -114,7 +124,9 @@ export default {
 - **Outsourcing:** closing a domestic plant cuts Scope 1 emissions while Scope 3 rises; consumption-based accounting shows rich countries' footprints are higher than their territorial emissions.
 - **Efficiency vs sufficiency (Princen, *The Logic of Sufficiency*, 2005):** asking "how much is enough?" rather than "how much per unit?"
 - **Counter-argument:** incremental gains are often the only politically feasible path and still matter.
-- **Judgement:** combine efficiency with durability, reuse, reduced demand and full value-chain accounting.
+
+> [!judge] Judgement
+> Combine efficiency with durability, reuse, reduced demand and full value-chain accounting.
 
 ## Conclusion
 - **Answer:** the unintended consequences are rebound, growth-driven throughput, an illusion of progress and displaced harms.
@@ -157,14 +169,18 @@ export default {
 - **Belbin (1981):** we had a natural coordinator and an implementer but no completer-finisher, which showed in a rushed final edit. Use Belbin as a reflection tool, not as a scientifically validated personality test.
 - **Role ambiguity:** two of us drafted the same section while nobody owned referencing.
 - **Counter-argument:** strict task division created silos; we lost a shared view of the argument.
-- **Judgement:** clear ownership plus regular integration meetings.
+
+> [!judge] Judgement
+> Clear ownership plus regular integration meetings.
 
 ## Main point 2 — Communication, trust and conflict
 - **Psychological safety (Edmondson, 1999):** [was it safe to admit you had not finished, or to challenge a plan?]. Google's Project Aristotle (180 teams) found this the most important factor.
 - **Task vs relationship conflict (Jehn, 1995):** our disagreement about [approach] improved the final structure because we argued about ideas; when [a comment] felt personal, it turned into relationship conflict and slowed us down. De Dreu and Weingart (2003) found even task conflict often hurts performance unless trust is high.
 - **Groupthink (Janis, 1972):** near the deadline we agreed quickly to avoid tension and missed [a weakness].
 - **Collective intelligence (Woolley et al., 2010):** groups did better when members took turns speaking evenly and were socially perceptive, not when they had the highest individual IQ. Ask whether one voice dominated.
-- **Judgement:** the goal is not to remove conflict but to keep it about ideas.
+
+> [!judge] Judgement
+> The goal is not to remove conflict but to keep it about ideas.
 
 ## Main point 3 — Accountability, social loafing and what I would change
 - **Social loafing (Ringelmann, 1913; Latané et al., 1979):** effort falls when individual contributions are invisible. Karau and Williams's meta-analysis (1993) found it reliably across tasks, weaker when work is identifiable and valued.
@@ -220,7 +236,9 @@ export default {
 - **Consequences:** Purdue and executives pleaded guilty to misbranding in **2007**; Purdue pleaded guilty again in **2020**; the US Supreme Court blocked a deal shielding the Sackler family in 2024; a revised settlement of about **$7.4 billion** followed in 2025.
 - **Principal–agent chain:** patients rely on doctors; doctors relied partly on company information; the company was paid for volume.
 - **Counter-argument:** companies legitimately inform doctors; pain treatment matters.
-- **Judgement:** commercial success cannot justify misleading promotion.
+
+> [!judge] Judgement
+> Commercial success cannot justify misleading promotion.
 
 ## Main point 2 — Oversight and supply chains failed to detect risk
 - **FDA:** approved a misleading label; the reviewing officer later went to work for Purdue, a textbook concern about regulatory capture.
@@ -229,14 +247,18 @@ export default {
 - **Management lesson:** systems were built to move product at scale; compliance was a secondary function that lagged behind commercial growth.
 - **Normalisation of deviance (Vaughan, 1996):** each unusual order became normal.
 - **Counter-argument:** regulators and distributors cannot foresee every misuse; illicit fentanyl is a separate supply.
-- **Judgement:** oversight must be built into operations, not bolted on after expansion.
+
+> [!judge] Judgement
+> Oversight must be built into operations, not bolted on after expansion.
 
 ## Main point 3 — Fragmented accountability and externalised costs
 - **The problem of many hands (Thompson, 1980):** manufacturers promoted, doctors prescribed, distributors shipped, pharmacies dispensed, insurers reimbursed pills more readily than addiction treatment or physiotherapy, regulators supervised parts.
 - **Each actor optimised its own task;** nobody owned the system outcome.
 - **Externality:** profits were private; addiction, deaths, foster care, lost work and policing costs were public.
 - **Counter-argument:** many doctors prescribed in good faith; opioids are appropriate for some patients.
-- **Judgement:** systems need someone accountable for the full patient journey, from prescription to recovery.
+
+> [!judge] Judgement
+> Systems need someone accountable for the full patient journey, from prescription to recovery.
 
 ## Conclusion
 - **Answer:** the crisis was caused by organisations that did their narrow jobs too well and their wider responsibilities badly.
@@ -280,7 +302,9 @@ export default {
 - **Industrial Revolution:** factories brought centralised workplaces, specialised tasks and supervision; technology changed structure as well as output.
 - **Trist and Bamforth (1951):** mechanised longwall coal mining broke up self-managing teams and productivity fell; the Tavistock **socio-technical systems** view says technical and social systems must be designed together.
 - **Today:** algorithmic management allocates, times and rates work, as Taylor's stopwatch once did.
-- **Judgement:** ask who gains control and who loses discretion when new systems arrive.
+
+> [!judge] Judgement
+> Ask who gains control and who loses discretion when new systems arrive.
 
 ## Main point 2 — Philosophy: technology is not neutral
 - **Heidegger, "The Question Concerning Technology" (1954):** modern technology "enframes" the world as a stock of resources to be ordered and optimised.
@@ -290,7 +314,9 @@ export default {
 - **Example:** productivity dashboards reduce employees to measurable outputs; Amazon France was fined **€32 million** (2024) for over-intrusive monitoring.
 - **Example:** recruitment algorithms trained on past data reproduce past bias (Amazon scrapped its tool in 2018).
 - **Counter-argument:** technology also removes drudgery, improves safety and creates flexibility.
-- **Judgement:** ask not only "does it work?" but "what values does it embed?"
+
+> [!judge] Judgement
+> Ask not only "does it work?" but "what values does it embed?"
 
 ## Main point 3 — Anthropology and sociology: technology is shaped by culture and use
 - **Pinch and Bijker (1984):** the social construction of technology: the bicycle's design was settled by competing social groups, not by engineering alone.
@@ -299,7 +325,9 @@ export default {
 - **Same tool, different outcomes:** the same software succeeds or fails depending on culture and trust.
 - **Environment:** AI depends on data centres, energy, water, chips and global supply chains; Irish data centres used **23%** of metered electricity in 2025.
 - **Counter-argument:** managers cannot philosophise about every tool before adopting it.
-- **Judgement:** a broader view does not mean rejecting technology; it means seeing consequences beyond operations.
+
+> [!judge] Judgement
+> A broader view does not mean rejecting technology; it means seeing consequences beyond operations.
 
 ## Conclusion
 - **Answer:** the broader concept gives managers a way to see technology as a decision about power, culture and the environment, not just a productivity tool.

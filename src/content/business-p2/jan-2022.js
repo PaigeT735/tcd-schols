@@ -32,7 +32,9 @@ The best answers define the concept, set out competing theories, apply them to r
   - **Hackman (2002):** team performance depends on design conditions (a real team, compelling direction, enabling structure, supportive context, expert coaching), not just personalities.
   - **Lencioni (2002):** absence of trust leads to fear of conflict, lack of commitment, avoided accountability and inattention to results.
 - **Counter-argument:** structural explanations can excuse individuals.
-- **Judgement:** both are needed: individual accountability and system redesign.
+
+> [!judge] Judgement
+> Both are needed: individual accountability and system redesign.
 
 ## Main point 2 — How a manager should intervene
 - **Claim:** effective intervention works at three levels: individual, team and organisation.
@@ -42,7 +44,9 @@ The best answers define the concept, set out competing theories, apply them to r
   - **Leader behaviour:** admit your own mistakes, invite challenge, run meetings so juniors speak first. Telling people to "speak up" is useless if seniors punish dissent.
   - **Evidence:** Google's **Project Aristotle** (180 teams) found psychological safety was the strongest of five factors behind effective teams.
 - **Counter-argument:** facilitated sessions can become cosmetic, and some situations need removal.
-- **Judgement:** escalate: coach, then formal process, then exit if behaviour persists.
+
+> [!judge] Judgement
+> Escalate: coach, then formal process, then exit if behaviour persists.
 
 ## Main point 3 — Can a manager afford to confront a toxic high performer?
 - **Claim:** the hardest case is the star who brings in revenue; the evidence says tolerating them costs more.
@@ -51,7 +55,9 @@ The best answers define the concept, set out competing theories, apply them to r
   - **Incivility (Porath and Pearson, 2013):** of employees treated rudely, **48%** deliberately reduced effort and **78%** said their commitment declined.
   - **Hidden costs:** absenteeism, errors, lost knowledge, legal and reputational damage.
 - **Counter-argument:** high standards and blunt feedback are not toxic when applied fairly; some elite teams are demanding by design.
-- **Judgement:** measure performance by **results and how they are achieved**.
+
+> [!judge] Judgement
+> Measure performance by **results and how they are achieved**.
 
 ## Conclusion
 - **Answer:** teams turn toxic when individual behaviour meets a system that rewards or tolerates it.
@@ -102,7 +108,9 @@ The best answers define the concept, set out competing theories, apply them to r
   - **Porter and Kramer (2011):** creating shared value: profit from solving social problems.
   - **Examples:** energy efficiency cuts both emissions and bills; less packaging cuts material and transport costs; **Interface** carpets (Mission Zero, 1994) cut emissions while staying profitable; renewables reduce exposure to fossil price shocks, as the **2026 Hormuz** oil shock showed.
 - **Counter-argument:** up-front costs are high and payback can take years; small firms may lack capital.
-- **Judgement:** win-wins exist, but they are not automatic and are usually the "low-hanging fruit".
+
+> [!judge] Judgement
+> Win-wins exist, but they are not automatic and are usually the "low-hanging fruit".
 
 ## Main point 2 — The limit: externalities mean some necessary action is unprofitable
 - **Claim:** pollution is often profitable for the polluter because society pays.
@@ -112,7 +120,9 @@ The best answers define the concept, set out competing theories, apply them to r
   - **Stern Review (2006):** acting costs about **1%** of GDP a year; not acting could cost **5–20%**, but those costs fall on society, not the firm.
   - **So regulation is needed:** carbon prices, standards, bans.
 - **Counter-argument:** the Porter Hypothesis says regulation itself can create innovation and new markets.
-- **Judgement:** win-win cannot replace government intervention where private incentives conflict with public welfare.
+
+> [!judge] Judgement
+> Win-win cannot replace government intervention where private incentives conflict with public welfare.
 
 ## Main point 3 — Win-win can become greenwashing and relative improvement
 - **Claim:** the logic lets firms claim progress without changing the business model.
@@ -121,7 +131,9 @@ The best answers define the concept, set out competing theories, apply them to r
   - **Elkington's own "recall" (Harvard Business Review, 2018):** he said the triple bottom line had become an accounting tool for trade-offs rather than a push for system change.
   - **Critical scholars:** Wright and Nyberg (2015) argue firms absorb climate concern into business-as-usual ("creative self-destruction").
 - **Counter-argument:** profit incentives scale green technology faster than charity or the state alone (solar costs fell about **90%** in a decade).
-- **Judgement:** environmental claims need measurable absolute targets, transparent reporting and independent verification.
+
+> [!judge] Judgement
+> Environmental claims need measurable absolute targets, transparent reporting and independent verification.
 
 ## Conclusion
 - **Answer:** win-win is real but partial. It describes the first, easiest stage of change.
@@ -171,7 +183,9 @@ The best answers define the concept, set out competing theories, apply them to r
   - **Weber (1922):** bureaucracy: rules, hierarchy, written records, impersonal authority.
   - **Example:** an assembly line or an Amazon fulfilment centre: standard tasks, targets and quality checks.
 - **Counter-argument:** Mintzberg (1973, 1975) observed real managers and found their work brief, varied, fragmented and verbal, not orderly planning. He described **ten roles** in three groups: interpersonal, informational and decisional.
-- **Judgement:** efficiency is a core responsibility but not the whole definition.
+
+> [!judge] Judgement
+> Efficiency is a core responsibility but not the whole definition.
 
 ## Main point 2 — Management as people, relationships and leadership
 - **Claim:** organisations are social systems, so management means working with people.
@@ -181,7 +195,9 @@ The best answers define the concept, set out competing theories, apply them to r
   - **Kotter (1990):** management copes with complexity; leadership copes with change.
   - **Example:** a project manager cannot simply impose a deadline; they coordinate skills, resolve disagreement and sustain motivation.
 - **Counter-argument:** participation slows decisions, especially in emergencies or regulated settings.
-- **Judgement:** good managers adapt style to task, people and situation (contingency theory).
+
+> [!judge] Judgement
+> Good managers adapt style to task, people and situation (contingency theory).
 
 ## Main point 3 — Management as power and value choices
 - **Claim:** management decisions distribute rewards, risks and control, so they are never purely technical.
@@ -192,7 +208,9 @@ The best answers define the concept, set out competing theories, apply them to r
   - **Ghoshal (2005):** bad management theories, taught as neutral science, encourage bad practice (for example, assuming managers are purely self-interested).
   - **Today:** algorithmic management makes these choices invisible by putting them into software.
 - **Counter-argument:** managers work within legal, financial and competitive constraints; they cannot satisfy everyone.
-- **Judgement:** management always involves choices about power and competing interests, even when presented as neutral.
+
+> [!judge] Judgement
+> Management always involves choices about power and competing interests, even when presented as neutral.
 
 ## Conclusion
 - **Answer:** management is the coordination of people and resources towards goals, but deciding the goals and how to pursue them is a moral and political act.
@@ -241,7 +259,9 @@ The best answers define the concept, set out competing theories, apply them to r
   - **Availability:** after a high-profile cyberattack, managers over-invest against that threat.
   - **Overconfidence and planning fallacy:** Flyvbjerg's study of over **16,000** projects found only **8.5%** met budget and schedule, and **0.5%** met budget, schedule and benefits. Dublin's National Children's Hospital rose from about €650 million to well over **€2 billion**.
   - **Escalation of commitment and sunk cost:** Concorde.
-- **Judgement:** experience does not cure bias and can make people more confident in flawed assumptions.
+
+> [!judge] Judgement
+> Experience does not cure bias and can make people more confident in flawed assumptions.
 
 ## Main point 2 — Processes can reduce what individuals cannot remove
 - **Claim:** the unit of debiasing is the decision process, not the individual mind.
@@ -250,7 +270,9 @@ The best answers define the concept, set out competing theories, apply them to r
   - **Diverse teams** expose blind spots; groupthink (Janis, 1972) is the opposite.
   - **Example:** before a major deal, a board requires an independent valuation, downside scenarios and a written case for proceeding.
 - **Counter-argument:** these processes cost time and can create bureaucracy and indecision.
-- **Judgement:** apply heavy scrutiny to costly, irreversible decisions; let small reversible ones go fast.
+
+> [!judge] Judgement
+> Apply heavy scrutiny to costly, irreversible decisions; let small reversible ones go fast.
 
 ## Main point 3 — Data and AI: cure or new source of error?
 - **Claim:** algorithms can be more consistent than people, but they inherit and add biases.
@@ -258,7 +280,9 @@ The best answers define the concept, set out competing theories, apply them to r
   - **Against:** **Amazon** scrapped an AI recruiting tool in 2018 because it downgraded CVs containing "women's"; Obermeyer et al. (2019) found a US health algorithm under-referred Black patients because it used past spending as a proxy for need.
   - **Automation bias:** people over-trust machine outputs. **Algorithm aversion** (Dietvorst et al., 2015): people abandon an algorithm after seeing it err once, even when it beats them.
   - **Regulation:** the EU AI Act treats AI used in hiring and worker management as **high-risk**; those rules now apply from **2 December 2027** after the 2026 Digital Omnibus deal.
-- **Judgement:** technology helps only if managers question its data and assumptions; responsibility stays with them.
+
+> [!judge] Judgement
+> Technology helps only if managers question its data and assumptions; responsibility stays with them.
 
 ## Conclusion
 - **Answer:** no, managers cannot fully escape their failings, but they can stop those failings deciding outcomes.
@@ -317,7 +341,9 @@ The best answers define the concept, set out competing theories, apply them to r
   - **Hypercompetition (D'Aveni, 1994):** advantages are temporary in fast-moving markets.
   - **Sustainability blind spot:** externalities and ecological limits sit outside the model (2026 B2).
 - **Counter-argument:** Porter's 2008 HBR update addressed complements and argued the forces still apply to new industries; network effects can be read as entry barriers.
-- **Judgement:** useful, but managers must not force new business models into rigid categories.
+
+> [!judge] Judgement
+> Useful, but managers must not force new business models into rigid categories.
 
 ## Main point 3 — Internal capabilities explain why firms in the same industry differ
 - **Claim:** the biggest critique is that firm-level differences outweigh industry ones.
@@ -327,7 +353,9 @@ The best answers define the concept, set out competing theories, apply them to r
   - **Teece, Pisano and Shuen (1997):** dynamic capabilities: the ability to reconfigure resources as markets change.
   - **Example:** Amazon and Ryanair operate in low-margin industries but earn strong returns through logistics, data and cost discipline.
 - **Counter-argument:** Porter was answering a different question (industry profitability), not claiming to explain every firm.
-- **Judgement:** Porter supplies the outside-in view; the resource-based view supplies the inside-out view. Both are needed.
+
+> [!judge] Judgement
+> Porter supplies the outside-in view; the resource-based view supplies the inside-out view. Both are needed.
 
 ## Conclusion
 - **Answer:** yes, it deserves its citations, because it made industry structure analysable and remains useful decades later.

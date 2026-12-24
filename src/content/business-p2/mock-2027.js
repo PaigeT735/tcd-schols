@@ -53,7 +53,9 @@ These are predictions, not leaks. The depth behind each plan is in the matching 
 - **Framing:** "war on motorists" frames block road-space reallocation.
 - **Meadows's own warning:** people often push leverage points in the wrong direction.
 - **Counter-argument:** parameter changes can tip systems when large enough (carbon prices; Norway's EV tax exemptions pushed EVs to over **80%** of new cars).
-- **Judgement:** parameters work best as part of a package that changes rules and goals.
+
+> [!judge] Judgement
+> Parameters work best as part of a package that changes rules and goals.
 
 ## Conclusion
 - **Answer:** car dependence is held in place by reinforcing loops; the biggest gains come from changing rules, goals and the paradigm of mobility.
@@ -108,7 +110,9 @@ See Mock Exam section 2 for the full systems toolkit.`,
 - **Procedural and recognition justice (Schlosberg):** who decides? Just-transition mechanisms (ILO, 2015) matter more than the label.
 - **Global justice:** common but differentiated responsibilities (UNFCCC, 1992): rich countries should reduce throughput so poorer ones can grow.
 - **A middle path:** "a-growth" (van den Bergh): stop treating GDP as the goal; post-growth policies in rich countries; well-being budgets (New Zealand, 2019; Ireland's Well-being Framework).
-- **Judgement:** degrowth is more consistent with justice in principle, but only with a just-transition package; green growth is more feasible but unjust if it fails.
+
+> [!judge] Judgement
+> Degrowth is more consistent with justice in principle, but only with a just-transition package; green growth is more feasible but unjust if it fails.
 
 ## Conclusion
 - **Answer:** neither alone; the most just path is green investment plus post-growth goals for rich economies and redistribution.
@@ -155,7 +159,9 @@ See Mock Exam section 3 for the full worldviews and justice toolkit.`,
 - **Due diligence:** Rana Plaza (2013) happened despite voluntary codes; the Bangladesh Accord worked because it was legally binding.
 - **Free riding:** firms that invest bear costs; laggards do not.
 - **Partial counterweight:** other rules still apply: the Empowering Consumers Directive bans unsubstantiated green claims from **27 September 2026**; ISSB standards spread globally.
-- **Judgement:** voluntary action is a useful accelerator, not a foundation.
+
+> [!judge] Judgement
+> Voluntary action is a useful accelerator, not a foundation.
 
 ## Conclusion
 - **Answer:** "simplification" framed a political choice as a technical fix; voluntary approaches cannot replace transparency and accountability that only mandatory rules guarantee.
@@ -247,7 +253,9 @@ See Mock Exam section 9 for the position-statement template and other sectors.`,
 - **Transactional fit and failure:** effective for routine, measurable work (call centres, logistics), but Wells Fargo's target-and-reward system produced about **3.5 million** fake accounts.
 - **Servant leadership:** strong in professional services and healthcare; criticised as slow in crises and open to exploitation.
 - **Contingency (Fiedler, 1967; Hersey and Blanchard):** effectiveness depends on situation; Grint (2005) says wicked problems need leadership that asks questions, critical crises need command.
-- **Judgement:** no style is best everywhere; the best leaders combine vision with clear exchange and genuine care.
+
+> [!judge] Judgement
+> No style is best everywhere; the best leaders combine vision with clear exchange and genuine care.
 
 ## Main point 3 — What responsible leadership requires in crises
 - **Maak and Pless (2006):** leaders build trusting relationships with all stakeholders; roles include steward, citizen, servant, visionary, architect and change agent.
@@ -259,7 +267,9 @@ See Mock Exam section 9 for the position-statement template and other sectors.`,
   - **Courage under backlash:** in 2025–26, as the EU cut sustainability rules and US firms retreated, responsible leaders kept commitments.
 - **Examples:** Yvon Chouinard transferred Patagonia (valued at about **$3 billion**) to a trust and non-profit in 2022 so profits fund climate work; Ørsted's leadership moved from 85% fossil to mostly renewable.
 - **Critique:** responsible leadership can be rhetoric; boards and investors may punish it (Emmanuel Faber was ousted from Danone in 2021 after activist pressure).
-- **Judgement:** responsible leadership is tested when it is costly.
+
+> [!judge] Judgement
+> Responsible leadership is tested when it is costly.
 
 ## Conclusion
 - **Answer:** leaders influence through vision, exchange and service; outcomes depend on fit and on checks against abuse.
@@ -305,7 +315,9 @@ See Mock Exam section 4 for all leadership theories and cases.`,
 - **Encourage:** algorithms can optimise delivery routes and loads, schedule energy use, nudge low-carbon travel, and give teams real-time energy and waste data (social comparison cut household energy about **2%** in Opower trials).
 - **Undermine:** speed targets push drivers to rush and idle; ultra-fast delivery promises raise emissions; the energy cost of AI (Irish data centres **23%** of metered electricity); metrics crowd out intrinsic environmental motivation; surveillance damages trust needed for voluntary green behaviour.
 - **Design principles:** human oversight; transparency; worker participation in design (socio-technical systems, Trist and Bamforth); include environmental metrics; measure the tool's own footprint.
-- **Judgement:** the same tool can serve either; governance decides.
+
+> [!judge] Judgement
+> The same tool can serve either; governance decides.
 
 ## Conclusion
 - **Answer:** algorithmic management offers efficiency and consistency but risks control, bias and opacity; benefits flow mainly to organisations unless workers have voice.
@@ -395,7 +407,10 @@ See Mock Exam section 1 for the full teams toolkit.`,
 ## Main point 3 — Which explains lasting advantage better?
 - **Contrast with fast fashion:** Shein's position (ultra-low cost, data-driven speed) is powerful under current rules, but exposed to regulation (French anti-fast-fashion law; EU ecodesign and extended producer responsibility).
 - **Synthesis:** positioning tells you where the market is going; capabilities determine whether you can get there first and stay.
-- **Judgement:** the RBV better explains *lasting* advantage, because positions in sustainability are easily copied while capabilities are not; but firms must reposition as the industry changes (combine with Five Forces and stakeholder theory).
+
+> [!judge] Judgement
+> The RBV better explains *lasting* advantage, because positions in sustainability are easily copied while capabilities are not; but firms must reposition as the industry changes (combine with Five Forces and stakeholder theory).
+
 - **Caveat:** sustainability as advantage is not the same as sustainability as sufficient; some necessary action does not pay.
 
 ## Conclusion

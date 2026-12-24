@@ -123,17 +123,23 @@ export default {
       md: `#### 1. Efficiency vs autonomy
 - **For:** better matching, routing and scheduling; real-time feedback; lower costs; flexible hours for platform workers.
 - **Against:** loss of autonomy and discretion; work intensification; stress (SDT; job demands–resources).
-- **Judgement:** the same data can inform workers (Zuboff's "informate") or control them ("automate"); design decides.
+
+> [!judge] Judgement
+> The same data can inform workers (Zuboff's "informate") or control them ("automate"); design decides.
 
 #### 2. Objective or biased?
 - **For algorithms:** humans are biased and inconsistent; statistical prediction often beats experts (Meehl, 1954); algorithms can be audited, humans less so.
 - **Against:** biased data reproduce bias (Amazon 2018; Obermeyer et al., 2019); proxies hide discrimination; opacity prevents challenge.
-- **Judgement:** algorithms can reduce bias only with representative data, audits and contestability.
+
+> [!judge] Judgement
+> Algorithms can reduce bias only with representative data, audits and contestability.
 
 #### 3. Augmentation or replacement?
 - **Augmentation:** biggest gains for novices (+34%); AI as teammate (P&G 2025).
 - **Replacement:** entry-level jobs falling (Stanford); "so-so automation"; Klarna.
-- **Judgement:** the Turing Trap is a choice; managers decide whether to replace or augment.
+
+> [!judge] Judgement
+> The Turing Trap is a choice; managers decide whether to replace or augment.
 
 #### 4. Who is accountable?
 - **Problem:** responsibility diffuses between vendor, data scientist, manager and system (a version of the "many hands" problem from the 2025 opioid question).

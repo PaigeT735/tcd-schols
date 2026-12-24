@@ -105,7 +105,9 @@ export default {
 | Evidence | Thousands of firms with SBTi targets; BP, Shell and Coca-Cola weakened goals when costs rose | China's mandatory CSR reporting cut pollution (Chen et al., 2018); the Bangladesh Accord worked because it was binding |
 | Theory | Legitimacy, signalling, stakeholder pressure | Market failure, information asymmetry, free riding |
 
-- **Judgement:** voluntary action is a useful **accelerator**; mandatory rules are the **foundation**. Rana Plaza (2013) happened despite voluntary codes; the legally binding Accord then made factories safer.
+> [!judge] Judgement
+> Voluntary action is a useful **accelerator**; mandatory rules are the **foundation**. Rana Plaza (2013) happened despite voluntary codes; the legally binding Accord then made factories safer.
+
 - **Smart-mix argument (Ruggie's UN Guiding Principles, 2011):** combine voluntary and mandatory, national and international measures.`,
     },
     {
@@ -114,12 +116,16 @@ export default {
       md: `#### 1. Greenhushing vs greenwashing: which is worse?
 - **Greenwashing worse:** active deception distorts markets and delays policy.
 - **Greenhushing worse:** silence removes peer pressure and benchmarks; it can hide genuine progress and slow diffusion.
-- **Judgement:** both result from weak, inconsistent rules; mandatory standardised disclosure solves both.
+
+> [!judge] Judgement
+> Both result from weak, inconsistent rules; mandatory standardised disclosure solves both.
 
 #### 2. Is deregulation simplification?
 - **Yes:** early ESRS had over 1,000 data points; compliance burdens on mid-sized firms were real; competitiveness matters after the 2026 energy shock.
 - **No:** narrowing scope removes most firms from accountability; "simplification" is a frame that hides a policy choice (Lamb's "policy perfectionism" and "appeal to wellbeing").
-- **Judgement:** the goal was legitimate, the cut went further than needed.
+
+> [!judge] Judgement
+> The goal was legitimate, the cut went further than needed.
 
 #### 3. Can consumers fix greenwashing?
 - **Yes:** demand for verified products; boycotts.

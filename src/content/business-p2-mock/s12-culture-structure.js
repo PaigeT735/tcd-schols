@@ -141,12 +141,16 @@ export default {
       md: `#### 1. Can culture be managed?
 - **Yes:** Schein's embedding mechanisms; Nadella's Microsoft; culture can be changed through leadership, rewards and recruitment.
 - **No / only partly:** culture is emergent and plural (Martin); attempts to engineer it can produce cynicism and surface compliance ("espoused" values that nobody believes).
-- **Judgement:** leaders can shape the conditions in which culture evolves, not dictate it.
+
+> [!judge] Judgement
+> Leaders can shape the conditions in which culture evolves, not dictate it.
 
 #### 2. Is bureaucracy obsolete?
 - **Yes:** slow, rigid, demotivating; agile and self-managing forms (Buurtzorg, Haier) outperform in dynamic settings.
 - **No:** fairness, accountability, rule of law; essential in safety-critical and public settings; new forms often recreate hidden hierarchies.
-- **Judgement:** bureaucracy is a tool suited to stable, high-stakes, routine tasks; the problem is applying it everywhere.
+
+> [!judge] Judgement
+> Bureaucracy is a tool suited to stable, high-stakes, routine tasks; the problem is applying it everywhere.
 
 #### 3. Are classical theories still relevant?
 - **Yes:** Taylorism in algorithms and warehouses; Fayol's functions in every management job; Weber in public administration.
@@ -160,12 +164,15 @@ export default {
 #### 5. Structure or culture first?
 - **Structure first:** change incentives and reporting lines and behaviour follows.
 - **Culture first:** new structures fail if assumptions are unchanged (Zappos).
-- **Judgement:** align both; Schein lists structure as a secondary embedding mechanism.`,
+
+> [!judge] Judgement
+> Align both; Schein lists structure as a secondary embedding mechanism.`,
     },
     {
       id: 'sustainability',
       title: 'The sustainability link',
       md: `- **Culture:** sustainability often lives at Schein's **artefact** level (recycling bins, reports) while **basic assumptions** (growth, short-term returns) are untouched. Real change needs work at the assumption level.
+
 - **Structure:** a separate sustainability department is **differentiation**; delivery needs **integration**: cross-functional teams, sustainability goals in every unit's KPIs, a board sustainability committee, a chief sustainability officer with authority.
 - **Incentives:** linking executive pay to credible environmental targets (now common in large European firms) signals what the organisation really values.
 - **Mechanistic vs organic:** transitions are uncertain and need organic, learning structures; compliance needs mechanistic reliability. Many firms need both (ambidexterity: O'Reilly and Tushman, 2004).

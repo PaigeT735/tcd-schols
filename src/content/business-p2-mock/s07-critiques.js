@@ -121,27 +121,36 @@ export default {
       md: `#### 1. Can business be genuinely sustainable while pursuing growth?
 - **Yes:** absolute decoupling in some sectors and countries; clean-tech growth.
 - **No:** decoupling too slow (Haberl, 2020); rebound; material throughput rising.
-- **Judgement:** growth in clean sectors and decline in dirty ones; firm-level "growth" is fine if absolute impact falls.
+
+> [!judge] Judgement
+> Growth in clean sectors and decline in dirty ones; firm-level "growth" is fine if absolute impact falls.
 
 #### 2. Are net-zero pledges meaningful?
 - **Yes:** they set direction, create internal accountability and are increasingly verified.
 - **No:** distant dates, offsets, Scope 3 exclusions, lobbying contradictions; many already weakened.
-- **Judgement:** meaningful only with interim targets, Scope 3, limited offsets and independent verification (UN HLEG).
+
+> [!judge] Judgement
+> Meaningful only with interim targets, Scope 3, limited offsets and independent verification (UN HLEG).
 
 #### 3. Has CSR helped or hindered?
 - **Helped:** normalised reporting; created internal champions; supplier standards.
 - **Hindered:** legitimised business as usual; delayed regulation by promising self-regulation.
-- **Judgement:** CSR helps when it is backed by regulation, hinders when it substitutes for it.
+
+> [!judge] Judgement
+> CSR helps when it is backed by regulation, hinders when it substitutes for it.
 
 #### 4. Is circularity a solution or a distraction?
 - **Solution:** reuse and repair cut extraction; EU ecodesign rules and right to repair.
 - **Distraction:** recycling rates as a fig leaf for rising production.
-- **Judgement:** circularity works top of the waste hierarchy (reduce, reuse), not bottom (recycle).`,
+
+> [!judge] Judgement
+> Circularity works top of the waste hierarchy (reduce, reuse), not bottom (recycle).`,
     },
     {
       id: 'links',
       title: 'Links to other topics and past questions',
       md: `| Link | How to use it |
+
 | --- | --- |
 | 2022 Q2 win-win | The business case and its limits |
 | 2023 Q5 feasibility | Offsets least feasible; efficiency most |

@@ -119,17 +119,23 @@ export default {
       md: `#### 1. How useful are planetary boundaries?
 - **Useful:** a clear, science-based picture; links to the Doughnut; motivates absolute (not relative) targets; used by cities and some firms.
 - **Limits:** uncertain thresholds; global numbers hard to apply locally or to firms; may be read as "safe until the line" when damage is continuous; ignores justice unless paired with social boundaries.
-- **Judgement:** a compass for direction and urgency, not a precise budget.
+
+> [!judge] Judgement
+> A compass for direction and urgency, not a precise budget.
 
 #### 2. Prevention or adaptation first?
 - **Prevention:** cheaper, avoids irreversibility, protects those least able to adapt.
 - **Adaptation:** harms are already here (Storm Éowyn, heatwaves); people need protection now.
-- **Judgement:** both, but adaptation without prevention is an endless and rising bill.
+
+> [!judge] Judgement
+> Both, but adaptation without prevention is an endless and rising bill.
 
 #### 3. Is the precautionary principle wise?
 - **For:** irreversibility and asymmetry of risk; history of late lessons (asbestos, leaded petrol).
 - **Against:** Sunstein (*Laws of Fear*, 2005): taken literally it is paralysing, because inaction also has risks; it can block beneficial technology (some critics cite GM crops); "proactionary" principle as an alternative.
-- **Judgement:** proportionate precaution: act early where harm is serious and irreversible, weigh the risks of inaction too.
+
+> [!judge] Judgement
+> Proportionate precaution: act early where harm is serious and irreversible, weigh the risks of inaction too.
 
 #### 4. Can business respect planetary boundaries?
 - **Yes:** science-based targets for climate and nature; circular design; TNFD.

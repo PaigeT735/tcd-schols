@@ -127,12 +127,16 @@ export default {
       md: `#### 1. Industry or firm?
 - **Porter:** industry structure sets the profit potential.
 - **RBV:** firm effects are larger (Rumelt).
-- **Judgement:** complementary: Porter for where to compete, RBV for how to win.
+
+> [!judge] Judgement
+> Complementary: Porter for where to compete, RBV for how to win.
 
 #### 2. Can sustainability be a lasting advantage?
 - **Yes:** capabilities in clean technology, stakeholder trust and brand are hard to copy (Hart; Patagonia).
 - **No:** once rules require it, it becomes table stakes; green positions are imitated (Orsato's warning that eco-branding works only when customers will pay and claims are credible).
-- **Judgement:** lasting only when embedded in socially complex capabilities and when the firm keeps moving.
+
+> [!judge] Judgement
+> Lasting only when embedded in socially complex capabilities and when the firm keeps moving.
 
 #### 3. Shareholders or stakeholders?
 - **Friedman:** managers are agents of owners; social goals belong to government.
@@ -143,7 +147,9 @@ export default {
 #### 4. Planned or emergent?
 - **Design and planning schools:** deliberate strategy, clear goals.
 - **Mintzberg:** most realised strategy is emergent (Honda).
-- **Judgement:** sustainability needs a deliberate direction (net-zero targets) and emergent learning (experiments).
+
+> [!judge] Judgement
+> Sustainability needs a deliberate direction (net-zero targets) and emergent learning (experiments).
 
 #### 5. Is "shared value" a new idea or rebranded CSR?
 - **For:** moves social issues into core strategy.

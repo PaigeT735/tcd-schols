@@ -138,17 +138,23 @@ export default {
       md: `#### 1. Born or made?
 - **Born:** heritable traits (extraversion, intelligence); twin studies suggest some heritability of leadership roles.
 - **Made:** behaviours can be learned; leadership development and coaching work; context selects leaders.
-- **Judgement:** traits shape emergence; skills and context shape effectiveness.
+
+> [!judge] Judgement
+> Traits shape emergence; skills and context shape effectiveness.
 
 #### 2. Is transformational leadership always good?
 - **For:** strong meta-analytic support; motivates beyond self-interest.
 - **Against:** the "dark side of charisma" (Conger, 1990): dependence, groupthink, unethical visions (Holmes, Neumann); measurement problems (the MLQ blends leader behaviour with outcomes; van Knippenberg and Sitkin, 2013, called for the concept to be rebuilt).
-- **Judgement:** vision needs accountability, dissent and ethics.
+
+> [!judge] Judgement
+> Vision needs accountability, dissent and ethics.
 
 #### 3. Does leadership matter, or is it romanticised?
 - **"Romance of leadership" (Meindl, 1985):** people over-attribute outcomes to leaders.
 - **Evidence it matters:** CEO effects on firm performance are measurable; Gallup's 70%.
-- **Judgement:** leaders matter most where they shape culture and systems, less where markets dominate.
+
+> [!judge] Judgement
+> Leaders matter most where they shape culture and systems, less where markets dominate.
 
 #### 4. Leadership or management?
 - **Kotter:** different functions; organisations need both.
@@ -157,7 +163,9 @@ export default {
 #### 5. Can leadership be responsible inside a profit-driven firm?
 - **Yes:** stakeholder value builds long-term success (Polman, Chouinard, Ørsted).
 - **No / limited:** investors punish it (Faber); competition limits it; "responsible" can be branding.
-- **Judgement:** responsible leadership needs supportive governance (ownership, board, regulation).
+
+> [!judge] Judgement
+> Responsible leadership needs supportive governance (ownership, board, regulation).
 
 #### 6. Heroic or distributed leadership?
 - **Heroic:** clear accountability, fast decisions.

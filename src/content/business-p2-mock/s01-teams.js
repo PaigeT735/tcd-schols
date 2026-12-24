@@ -140,22 +140,30 @@ export default {
       md: `#### 1. Are teams better than individuals?
 - **For:** complementary skills, error-checking, commitment, learning (Katzenbach and Smith).
 - **Against:** process losses, loafing, conformity; Hackman argued many organisational "teams" perform worse than their best member would alone.
-- **Judgement:** teams win on complex, interdependent tasks if designed well; for simple additive tasks individuals may be better.
+
+> [!judge] Judgement
+> Teams win on complex, interdependent tasks if designed well; for simple additive tasks individuals may be better.
 
 #### 2. Is conflict good?
 - **For:** task conflict surfaces ideas and errors; "devil's advocate" improves decisions (Schwenk, 1990).
 - **Against:** meta-analyses show conflict often hurts (De Dreu and Weingart, 2003); task conflict easily becomes personal.
-- **Judgement:** debate about ideas helps only where trust and safety are high (De Wit et al., 2012).
+
+> [!judge] Judgement
+> Debate about ideas helps only where trust and safety are high (De Wit et al., 2012).
 
 #### 3. Is cohesion good?
 - **For:** commitment, cooperation, lower turnover.
 - **Against:** groupthink, exclusion of outsiders, hiding problems from management.
-- **Judgement:** cohesion around a task and norms of challenge, not cohesion around loyalty.
+
+> [!judge] Judgement
+> Cohesion around a task and norms of challenge, not cohesion around loyalty.
 
 #### 4. Does diversity improve performance?
 - **For:** information and perspectives; better accuracy (Phillips et al., 2009).
 - **Against:** categorisation and faultlines reduce trust; average effects are small; McKinsey's link between diversity and profit did not replicate (Green and Hand, 2024).
-- **Judgement:** diversity is a potential that inclusion and leadership must unlock.
+
+> [!judge] Judgement
+> Diversity is a potential that inclusion and leadership must unlock.
 
 #### 5. Bad apples or bad barrels?
 - **Individuals matter** (Felps et al.), but systems decide whether bad behaviour spreads (incentives, leaders' modelling, Bandura).

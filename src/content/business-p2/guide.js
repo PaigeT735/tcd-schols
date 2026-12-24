@@ -6,28 +6,32 @@ export default {
   summary: `Paper 2 examines the two compulsory first-year business modules: **Enacting Sustainable Development** (BUU11570) and **Fundamentals of Management and Organisation** (BUU11580). Since January 2026 it has been split into **Section A (sustainability)** and **Section B (management)**, with **two answers from each**.
 
 Unlike Paper 1, this paper rewards **named theory**. The safest preparation is a toolkit of thinkers, models and examples you can recombine, plus a sustainability paragraph you can bolt onto any management answer.`,
-  meta: [['Paper', 'XSCH3460 · Business Paper 2'], ['Answer', 'Two from A, two from B'], ['Time', '2 h 15 min'], ['Per answer', '~33 min']],
+  meta: [['Paper', 'XSCH3460 · Business Paper 2'], ['Answer', 'Two from A, two from B'], ['Time', '2 h 15 min'], ['Per answer', '~33 min'], ['Audited', '24 Dec 2026']],
   sections: [
     {
       id: 'bottom-line',
       title: 'Bottom line',
       md: `!stat 4 answers | Two from Section A and two from Section B, equal marks
 !stat ~33 min | Per answer, including 3–4 minutes of planning
-!stat 26 questions | Analysed: January 2022, 2023, 2025 and 2026 (2024 not available)
-!stat 4 of 4 | Papers with a teams question; the closest thing to a certainty
+!stat 31 questions | Analysed: January 2021, 2022, 2023, 2025 and 2026 (no 2023/24 paper is published)
+!stat 4 of 5 | Papers with a teams question (every paper since 2022); the closest thing to a certainty
+
+> [!exam] December audit
+> The **January 2021** paper (now its own tab) was missing from the first version of this guide. It shows that **leadership** ("Can leadership be taught?"), **technology** and **CSR** have all been examined before, and that **Porter** has appeared in **four of five** papers. The **Strategy** tab sets out the tailored plan, the Paper 1 overlap map and an updated evidence bank.
 
 - **Expect the January 2026 format again.** Your cohort took the same two modules as the 2026 cohort, so the reason for the split still applies. The 2026-27 descriptor does not state the number of questions, so confirm with the Business School before January.
 - **Section A favourites:** systems thinking and futures (**60%**); worldviews, values and justice (**55%**); a critique of a comfortable business story (**45%**); misinformation and greenwashing (**40%**); a role-play position statement (**40%**); planetary boundaries and prevention (**30%**).
-- **Section B favourites:** teams (**75%**); leadership (**60%**); technology and algorithmic management (**55%**); strategy beyond Porter (**55%**); decision-making (**30%**); culture and structure (**25%**); history of management (**25%**).
+- **Section B favourites:** teams (**75%**); leadership (**60%**; asked once, in 2021, under a different setter); technology and algorithmic management (**55%**); strategy beyond Porter (**55%**); decision-making (**30%**); culture and structure (**25%**); history of management (**25%**).
 - **Every Section B question will probably end with a sustainability twist.** In 2026 motivation, strategy, structure and internationalisation all did. Prepare one adaptable sustainability paragraph per topic (see below).
 - **The format is the biggest risk.** Four answers in 2 h 15 min is twice the old pace. Multi-part questions punish anyone who skips a part. Practise timed answers.
-- **The percentages are judgements** from four papers, only one in the new format. They tell you where to spend time first, not what to skip.`,
+- **The percentages are judgements** from five papers, only one in the new format. They tell you where to spend time first, not what to skip.`,
     },
     {
       id: 'format',
       title: 'Format and what changed in 2026',
       md: `| Year | Setter(s) | Format | Pace |
 | --- | --- | --- | --- |
+| 2021 | Mary Lee Rhodes, Jason Pak (online, older syllabus with numbered themes) | Answer 3 of 5 | ~45 min each |
 | 2022 | Norah Campbell | Answer 3 of 5 | ~45 min each |
 | 2023 | Norah Campbell | Answer 3 of 5 | ~45 min each |
 | 2025 | Norah Campbell | Answer 3 of 5 | ~45 min each |
@@ -35,7 +39,7 @@ Unlike Paper 1, this paper rewards **named theory**. The safest preparation is a
 
 - **Twice as many answers in the same time.** Four answers in 2 h 15 min, separate booklets per section.
 - **Section A maps onto the sustainability module's five themes:** (1) planetary boundaries and doughnut economics; (2) systems complexity and future forecasting; (3) worldviews and values for sustainable justice; (4) problem framing: prevention, mitigation and adaptation; (5) misinformation. In 2026, A1 used theme 1, A3 theme 5, A4 theme 4, and A2 partly theme 2. **Themes 2 and 3 were never directly examined.**
-- **Section B is textbook-structured.** Every 2026 B question said "drawing on theory", asked for a real example and ended with a sustainability link. The management module's outcomes cover leadership, teams, strategy, organisational design, and the impact of technology, growth and the natural environment. **Leadership and technology were not examined in 2026.**
+- **Section B is textbook-structured.** Every 2026 B question said "drawing on theory", asked for a real example and ended with a sustainability link. The management module's outcomes cover leadership, teams, strategy, organisational design, and the impact of technology, growth and the natural environment. **Leadership and technology were not examined in 2026** (both appeared in 2021, and technology again in 2025).
 - **Both modules were assessed by tutorials and multiple-choice tests**, so you have probably never written a timed essay on this material. That is why practice matters more here than for Paper 1.
 
 #### Who probably sets which section (inferred from who taught each module)
@@ -49,17 +53,18 @@ Unlike Paper 1, this paper rewards **named theory**. The safest preparation is a
     },
     {
       id: 'patterns',
-      title: 'Patterns across the four papers',
-      md: `| Pattern | 2022 | 2023 | 2025 | 2026 | Read |
-| --- | --- | --- | --- | --- | --- |
-| Teams and team dynamics | Q1 toxic teams | Q2 toxic-team memo | Q3 team reflection | B1 motivation and teams | **4 of 4**: near-certain |
-| Ecology and management | Q2 win-win | Q5 climate strategy | Q2 efficiency | All of A, plus every B question | **4 of 4**: certain |
-| Porter's Five Forces | Q5 | Q3 | — | B2 | **3 of 4**: very likely in some form |
-| Nature and history of management | Q3 | — | Q1 | — | 2 of 4 |
-| Decision-making and cognition | Q4 biases | Q1 intuition | — | — | 2 of 4; absent recently |
-| Technology | — | — | Q5 | — | 1 of 4; matches the B examiner's research |
-| A real case to diagnose | — | — | Q4 opioids | A2 agri-food | Rising |
-| Role-play or reflection | — | Q2 memo; Q4 reflection | Q3 reflection | A2 minister | 4 questions across 3 papers |
+      title: 'Patterns across the five papers',
+      md: `| Pattern | 2021 | 2022 | 2023 | 2025 | 2026 | Read |
+| --- | --- | --- | --- | --- | --- | --- |
+| Teams and team dynamics | — | Q1 toxic teams | Q2 toxic-team memo | Q3 team reflection | B1 motivation and teams | **4 of 5**, every paper since 2022: near-certain |
+| Ecology, CSR and management | Q4 is CSR a luxury? | Q2 win-win | Q5 climate strategy | Q2 efficiency | All of A, plus every B question | **5 of 5**: certain |
+| Porter | Q5 "choosing what not to do" | Q5 Five Forces | Q3 Five Forces critique | — | B2 Five Forces | **4 of 5**: very likely in some form |
+| Nature and history of management | Q1 what is management? | Q3 what is management? | — | Q1 origins | — | 3 of 5 |
+| Decision-making and cognition | — | Q4 biases | Q1 intuition | — | — | 2 of 5; absent recently |
+| Technology | Q2 technology and globalisation | — | — | Q5 concept of technology | — | 2 of 5; matches the B examiner's research |
+| Leadership | Q3 can it be taught? | — | — | — | — | 1 of 5; never under the current B setter |
+| A real case to diagnose | — | — | — | Q4 opioids | A2 agri-food | Rising |
+| Role-play or reflection | — | — | Q2 memo; Q4 reflection | Q3 reflection | A2 minister | 4 questions across 3 papers |
 
 #### How the questions are built
 1. **Critique a canonical idea.** Porter three times, Mintzberg, win-win, efficiency, the origins of management. The examiners reward attacking a famous idea fairly, then judging what survives.
@@ -96,14 +101,14 @@ Unlike Paper 1, this paper rewards **named theory**. The safest preparation is a
 | Module outcome | Examined before | Status for January 2027 |
 | --- | --- | --- |
 | Teams and team formation | 2022, 2023, 2025, 2026 | Near-certain again, new angle |
-| Strategy | Porter 2022, 2023, 2026 | Very likely; a non-Porter framework is due |
-| Leadership | **Never** | **Prime candidate: the examiner is a professor of responsible leadership** |
-| Impact of technology | 2025 Q5 only | **Prime candidate: AI in people management is the examiner's research** |
+| Strategy | Porter 2021, 2022, 2023, 2026 | Very likely; a non-Porter framework is due |
+| Leadership | 2021 Q3 only (older syllabus, different setters) | **Prime candidate: the examiner is a professor of responsible leadership** |
+| Impact of technology | 2021 Q2, 2025 Q5 | **Prime candidate: AI in people management is the examiner's research** |
 | Organisational design | 2026 B3 | Used; culture could return |
 | Impact of growth | 2026 B3 (scaling) | Used |
 | Impact of the natural environment | Every 2026 B question | The add-on to every question |
 | Decision-making (older syllabus) | 2022, 2023 | Possible, especially as AI vs human judgement |
-| History and nature of management | 2022, 2025 | Possible, less likely under a new setter |
+| History and nature of management | 2021, 2022, 2025 | Possible, less likely under a new setter |
 | Internationalisation | 2026 B4 | Probably rested |`,
     },
     {
@@ -123,11 +128,11 @@ Unlike Paper 1, this paper rewards **named theory**. The safest preparation is a
 | Planetary boundaries | Planetary Health Check 2025: **7 of 9** boundaries breached; ocean acidification newly crossed | Planetary limits; prevention |
 | Tipping points | Global Tipping Points Report (October 2025): warm-water coral reefs are the first climate tipping point crossed | Systems; irreversibility; precaution |
 | Warming | Copernicus: 2023–2025 was the first three-year period averaging over **1.5°C**; 2025 was third-warmest at **1.47°C** | Mitigation and adaptation |
-| COP31, Antalya | 9–20 November 2026, Türkiye hosting, Australia presiding over negotiations; talks overran and drafts dropped explicit fossil-fuel language while keeping a "35 by 35" electrification goal and tripling adaptation finance by 2035 | Global governance; justice; framing |
+| COP31, Antalya | 9–22 November 2026 (two days over time), Türkiye hosting with Australia; the overarching "Antalya Pact" was **not adopted** after the EU, the UK and others objected that it lacked clear fossil-fuel and finance language; the second Global Stocktake was launched (UNFCCC; Carbon Brief) | Global governance; justice; framing; why consensus fails |
 | Engagement slump | Gallup (2026): global engagement **20%**, manager engagement down from 31% (2022) to **22%** (2025); cost ~**$10 trillion** | Leadership; teams; motivation |
 | AI and junior jobs | Stanford: 22–25-year-olds in the most AI-exposed jobs saw a **13–16%** relative fall in employment | Technology; teams; decision-making |
 
-Check the final COP31 text before the exam: it was still being negotiated on 22 November 2026.`,
+COP31's outcome is now known: no overarching decision. Use it as evidence of the limits of consensus-based global governance.`,
     },
     {
       id: 'predictions',
@@ -155,10 +160,10 @@ Check the final COP31 text before the exam: it was still being negotiated on 22 
 
 | Rank | Theme | Confidence | Why |
 | --- | --- | --- | --- |
-| 1 | Teams: formation, dynamics, conflict, diversity, psychological safety | 75% | 4 of 4 papers; examiner researches teamwork |
-| 2 | Leadership: trait, transformational, servant, responsible | 60% | Never examined; the examiner's job title |
-| 3 | Technology: AI, algorithmic management, people analytics | 55% | Learning outcome; the examiner's research |
-| 4 | Strategy: Porter again, or the resource-based view or stakeholder theory | 55% | Porter 3 of 4; a rival framework is due |
+| 1 | Teams: formation, dynamics, conflict, diversity, psychological safety | 75% | Every paper since 2022; examiner researches teamwork |
+| 2 | Leadership: trait, transformational, servant, responsible | 60% | Only in 2021 ("can it be taught?"); the current examiner's job title |
+| 3 | Technology: AI, algorithmic management, people analytics | 55% | 2021 and 2025; learning outcome; the examiner's research |
+| 4 | Strategy: Porter again, or the resource-based view or stakeholder theory | 55% | Porter 4 of 5; a rival framework is due |
 | 5 | Decision-making: bounded rationality, bias, intuition vs data | 30% | 2022, 2023; fits an AI angle |
 | 6 | Culture or structure | 25% | Design used in 2026 |
 | 7 | History and nature of management | 25% | A Campbell favourite |
@@ -175,7 +180,7 @@ The **Paper 2 Mock Exam** tab has twelve sections of notes in this order of prio
     {
       id: 'thinkers',
       title: 'Thinker bank: who to cite for what',
-      md: `These are the most reusable names across all four papers. Learn the year and one sentence for each.
+      md: `These are the most reusable names across all five papers. Learn the year and one sentence for each.
 
 | Thinker | Core idea | Use for |
 | --- | --- | --- |
@@ -237,7 +242,7 @@ The **Paper 2 Mock Exam** tab has twelve sections of notes in this order of prio
 - **Week 3:** technology and decision-making (sections 5, 10); write mock A2 and B2.
 - **Week 4:** greenwashing, position statements and planetary boundaries (sections 8, 9, 11); write A3, A4, B3, B4.
 - **Final fortnight:** culture and structure (section 12); two full papers under time.
-- Ask the Business School to confirm the format and for the January 2024 paper.`,
+- Ask the Business School to confirm the format. All published papers (2021, 2022, 2023, 2025, 2026) are now on this site; no 2023/24 paper is published.`,
     },
   ],
 };

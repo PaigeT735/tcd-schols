@@ -124,7 +124,10 @@ export default {
 ## Conclusion
 - **Answer:** the opportunities are in the **technology** (payments, settlement, programmable money); the problems are in the **speculative assets and weak governance**.
 - **Dogecoin** is the reductio: a joke coin worth billions shows how much of the market runs on narrative, not value.
-- **Judgement:** regulated stablecoins and tokenisation may last; most coins are speculative bets.
+
+> [!judge] Judgement
+> Regulated stablecoins and tokenisation may last; most coins are speculative bets.
+
 - **Final line:** crypto's best future looks less like a revolution against finance and more like a new plumbing system inside it.`,
       evidence: `!stat ~$69,000 | Bitcoin's November 2021 peak
 !stat ~$3tn | Total crypto market value at the 2021 peak

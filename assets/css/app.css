@@ -399,3 +399,31 @@ html[data-focus='true'] .page { padding-top: 56px; }
 .badge--orig { background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); }
 .badge--ai { background: color-mix(in srgb, #bf5468 14%, transparent); color: #bf5468; }
 .badge--recon { background: color-mix(in srgb, #9a7413 16%, transparent); color: #9a7413; }
+
+/* ==========================================================================
+   Typed callouts and highlights (study-handbook colour system)
+   key = indigo · stat/evidence = teal · case = slate · counter = plum · risk = terracotta · exam/judge = ochre
+   ========================================================================== */
+.callout { --c: #4a5a8a; margin: 16px 0 0; padding: 12px 16px 13px; border-radius: 8px;
+  background: color-mix(in srgb, var(--c) 9%, var(--surface-2)); border-left: 3px solid var(--c); }
+.callout__label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--c); margin-bottom: 4px; }
+.callout > .md, .callout > p:first-of-type { margin-top: 0; }
+.callout ul:first-child, .callout p:first-child, .callout ol:first-child { margin-top: 2px; }
+.callout--key { --c: #4a5a8a; }
+.callout--stat, .callout--evidence { --c: #2f7a6d; }
+.callout--case { --c: #5b6470; }
+.callout--counter { --c: #7a4b7d; }
+.callout--risk { --c: #b0583a; }
+.callout--exam, .callout--judge { --c: #a3761b; }
+.callout--angle { --c: #3d6f9c; }
+[data-theme='dark'] .callout--key { --c: #8fa0d6; }
+[data-theme='dark'] .callout--stat, [data-theme='dark'] .callout--evidence { --c: #6cc2b1; }
+[data-theme='dark'] .callout--case { --c: #a4adb8; }
+[data-theme='dark'] .callout--counter { --c: #c193c4; }
+[data-theme='dark'] .callout--risk { --c: #e2906f; }
+[data-theme='dark'] .callout--exam, [data-theme='dark'] .callout--judge { --c: #dcb35a; }
+[data-theme='dark'] .callout--angle { --c: #84b4dd; }
+.md mark.hl { background: color-mix(in srgb, #e0b13c 30%, transparent); color: inherit; padding: 0 2px; border-radius: 3px; }
+[data-theme='dark'] .md mark.hl { background: color-mix(in srgb, #dcb35a 32%, transparent); }
+.md strong { color: var(--ink-1); }

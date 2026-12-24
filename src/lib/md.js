@@ -39,10 +39,18 @@ export function inline(text) {
   // bold may contain *italic* runs (e.g. **Author, *Title* (2007)**)
   s = s.replace(/\*\*((?:[^*]|\*(?!\*))+?)\*\*/g, '<strong>$1</strong>');
   s = s.replace(/_\((Source[^)]*)\)_/g, '<span class="src">($1)</span>');
+  // ==highlight== for essential facts
+  s = s.replace(/==([^=\n]+?)==/g, '<mark class="hl">$1</mark>');
   s = s.replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?!\*)/g, '$1<em>$2</em>');
   s = s.replace(/(^|[\s(])_([^_\s][^_]*?)_(?=[\s.,;:)!?]|$)/g, '$1<em>$2</em>');
   return untoken(s);
 }
+
+/* Typed callouts: > [!kind] Optional label */
+const CALLOUTS = {
+  key: 'Key concept', stat: 'Key statistics', evidence: 'Evidence', case: 'Case study',
+  counter: 'Counter-argument', risk: 'Caution', exam: 'Exam insight', judge: 'Judgement', angle: 'Question angles',
+};
 
 const LIST_RE = /^(\s*)([-*•]|\d+[.)])\s+(.*)$/;
 const indentOf = (line) => line.replace(/\t/g, '    ').match(/^ */)[0].length;
@@ -133,7 +141,14 @@ export function md(src = '') {
     } else if (/^>/.test(line)) {
       const block = [];
       while (i < lines.length && /^>/.test(lines[i])) block.push(lines[i++].replace(/^>\s?/, ''));
-      html += `<blockquote>${md(block.join('\n'))}</blockquote>`;
+      const cm = block[0].match(/^\[!(\w+)\]\s*(.*)$/);
+      if (cm && CALLOUTS[cm[1].toLowerCase()]) {
+        const kind = cm[1].toLowerCase();
+        const label = cm[2].trim() || CALLOUTS[kind];
+        html += `<aside class="callout callout--${kind}"><div class="callout__label">${inline(label)}</div>${md(block.slice(1).join('\n'))}</aside>`;
+      } else {
+        html += `<blockquote>${md(block.join('\n'))}</blockquote>`;
+      }
     } else if (LIST_RE.test(line)) {
       const block = [];
       while (i < lines.length) {

@@ -3,24 +3,25 @@ export default {
   label: 'Exam guide',
   kind: 'guide',
   title: 'Business Paper 1: how the paper works and what to expect in 2027',
-  summary: `Business Paper 1 is a **business-ethics and political-economy paper** wearing a current-affairs coat. Expect six normative questions pegged to recent headlines, including at least one each on **AI, work, digital platforms and an Irish policy choice**. Your sitting is **4–8 January 2027**.
+  summary: `Business Paper 1 is a **business-ethics and political-economy paper** wearing a current-affairs coat. Across all five papers on record (2021, 2022, 2023, 2025, 2026), **work** and **corporate responsibility** appear every time, **climate** comes in clusters (2021, 2025), and frontier technology, platforms and Irish policy recur. Your sitting is **4–8 January 2027**.
 
-This guide combines your paper analysis (built on the 2021, 2022 and 2023 papers) with what the **January 2026** paper adds.`,
-  meta: [['Paper', 'XSCH3459 · General Paper'], ['Answer', 'Two of six'], ['Time', '2 h 15 min'], ['Per essay', '~65 min incl. planning']],
+This guide was **re-audited in December 2026** after the January 2025 paper was added; the earlier version, built on four papers, wrongly said sustainability had faded.`,
+  meta: [['Paper', 'XSCH3459 · General Paper'], ['Answer', 'Two of six'], ['Time', '2 h 15 min'], ['Per essay', '~65 min incl. planning; max 3 pages'], ['Audited', '24 Dec 2026']],
   sections: [
     {
       id: 'bottom-line',
       title: 'Bottom line',
       md: `!stat 2 of 6 | Questions to answer, equal marks
-!stat ~65 min | Per essay, including 8–10 minutes of planning
-!stat 4–8 Jan 2027 | Your sitting; questions written around October–November 2026
-!stat 60% | Top prediction: AI and early-career work
+!stat 5 papers | Analysed in full: 2021, 2022, 2023, 2025, 2026 (30 questions)
+!stat 5 of 5 | Papers with a work question, and with a corporate-responsibility question
+!stat 3 pages | Maximum per answer (2025 instruction)
 
-- **Evidence base:** the 2021, 2022 and 2022–23 papers (18 questions) analysed in full, plus the January 2026 paper (6 questions). The 2024 and 2025 papers are still missing.
-- **Strongest examiner preferences:** platforms and work **every year**, each time from a new angle; questions about **who is responsible for what**; **trade-offs between two legitimate goods**; **one Irish policy question** per paper since 2022.
-- **Top predictions for 2027:** AI and early-career work (**60%**); firms caught between conscience, the state and conflicting laws (**45%**); the AI investment boom and market power (**45%**); children and social media (**40%**); Ireland's FDI model under pressure (**40%**).
-- **What the 2026 paper confirmed:** generative AI appeared (as predicted), business schools came back twice, and corporate complicity returned with a new case (the Albanese report on Gaza instead of Russia).
-- **How to prepare:** a toolkit of concepts that travel, a bank of 2026 cases (see the **2026 topic bank** tab), and a fixed essay method. Practise the **Mock 2027** tab under time.`,
+> [!exam] The audit in one paragraph
+> The **January 2025** paper set three climate questions (degrowth, ESG, COP29 finance), a return-to-office question, a university-philanthropy question and a social-enterprise case. Adding it changes the picture: climate did **not** fade, platforms have been **absent for two papers**, and universities and business schools appear repeatedly.
+
+- **Strongest examiner preferences:** **work** and **corporate responsibility** in every paper, each time from a new angle; questions about **who is responsible for what**; **trade-offs between two legitimate goods**; questions about **universities and business schools** themselves (2021, 2025, 2026 ×2).
+- **Top predictions for 2027:** work (about **75%**), corporate responsibility (about **75%**), climate and the energy transition (about **55%**), AI economics and power (about **50%**), platforms and children (about **40%**), an Irish policy question (about **40%**).
+- **How to prepare:** the **Six predicted topics** tab (now Work, Corporate conscience, Climate, AI, Platforms, Ireland), the **Jan 2025** and **Jan 2026** plans, and a fixed essay method. Practise the **Mock 2027** tab under time.`,
     },
     {
       id: 'format',
@@ -39,35 +40,37 @@ This guide combines your paper analysis (built on the 2021, 2022 and 2023 papers
     {
       id: 'patterns',
       title: 'Examiner patterns',
-      md: `## Strong patterns (every year; treat as genuine preferences)
+      md: `## Strong patterns (every paper; treat as genuine preferences)
 
-| Pattern | 2021 | 2022 | 2023 | 2026 | Read |
-| --- | --- | --- | --- | --- | --- |
-| Social media / digital platforms | Q1 survival | Q1 content duties | Q2 public square | (none) | Every year to 2023, new angle each time; absent in 2026, so **overdue** |
-| Work and employment | Q5 future of work | Q5 meaning of work | Q4 WFH rights | Q4 AI and jobs (via business schools) | Every year, new angle each time |
-| Frontier technology / finance | Q4 big data | Q2 crypto, Q4 AI | (social media only) | Q4 generative AI | Near-annual |
-| Business ethics / responsibility | Q2, Q6 | Q1, Q3, Q6 | Q1, Q2, Q5 | Q1, Q3 | Dominant and growing |
-| Pegged to last year's headline | Q3 COVID | Q2 crypto, Q3 OECD tax | Q1 Qatar, Q2 Twitter, Q5 Russia, Q6 inflation | Q1 DEIB, Q2 far-right protests, Q3 Albanese | Growing: 4 of 6 in 2023 |
+| Pattern | 2021 | 2022 | 2023 | 2025 | 2026 | Read |
+| --- | --- | --- | --- | --- | --- | --- |
+| Work and employment | Q5 future of work | Q5 meaning of work | Q4 WFH rights | Q2 return to office | Q4 AI and jobs | **5 of 5**, new angle each time |
+| Business ethics / responsibility | Q6 SDGs | Q6 geopolitics | Q1 Qatar, Q5 Russia | Q3 ESG, Q4 philanthropy | Q1 DEIB, Q3 Albanese | **5 of 5**, dominant |
+| Pegged to last year's headline | Q3 COVID | Q2 crypto, Q3 OECD tax | Q1, Q2, Q5, Q6 | Q2 RTO, Q5 COP29 | Q1, Q2, Q3 | Strong since 2023 |
 
-## Moderate patterns (two of three years; likely, not guaranteed)
-- **One Irish policy question:** 2022 corporate tax, 2023 alcohol pricing. Both ask an Irish student to judge an Irish decision. (2026's Irish angle came through Q2's protests rather than a policy question.)
-- **State intervention in markets:** global minimum tax (2022), minimum unit pricing and windfall tax (2023). The question is always "is it justified?"
-- **Business and geopolitics:** 2022 Q6, 2023 Q1 (Qatar) and Q5 (Russia), 2026 Q3 (Gaza).
-- **A quotation as provocation:** Churchill (2021), Chomsky (2022). Test the quote; don't accept it.
-- **Business schools themselves:** 2021 Q2 and **twice in 2026** (Q2 and Q4). The examiners like asking you to judge their own institution.
+## Recurring patterns (two or three papers)
+- **Climate and sustainability:** five questions, but clustered: 2021 (Q2, Q6) and 2025 (Q1, Q3, Q5). Not asked in 2022, 2023 or 2026.
+- **Social media / platforms:** 2021, 2022, 2023, then absent in 2025 and 2026, so **overdue** on the examiners' habit of returning to favourite territory.
+- **Frontier technology:** big data (2021), crypto and AI (2022), generative AI (2026).
+- **One Irish policy question:** 2022 corporate tax, 2023 alcohol pricing; only indirect since (2026 Q2 protests).
+- **Universities and business schools:** 2021 Q2 (climate), 2025 Q4 (philanthropy), 2026 Q2 and Q4. The examiners like asking you to judge their own institutions.
+- **State intervention in markets:** minimum tax (2022), minimum unit pricing and windfall tax (2023), climate finance (2025).
+- **Entrepreneurship and organisation:** crises as opportunity (2021), Late-Plate business model (2025), efficiency vs resilience and business in 100 years (2026).
 
 ## How the questions are built
-1. **Context → abstraction → normative ask.** The 2023 template: a paragraph of facts, an instruction to step back to the general principle, then two or three "should / can / how" questions.
-2. **Opportunity vs harm framing.** Crypto "problems and opportunities"; AI "greatest opportunities"; Qatar "can they be worth it?" Answers that only list harms miss half the question.
-3. **Rights and duties language.** "Right to work from home", "right to monitor", "obligations", "responsibilities", "right to participate in a free market" (2026). This is moral-philosophy vocabulary.
-4. **A twist stakeholder.** Should alcohol sellers welcome a price floor? Should for-profit firms run the public square? The examiners like to ask from the unexpected party's side, and it's often where marks are won.
-5. **Personal voice is invited.** "In your view", "Do you have a view", "Will you try to find…".
+1. **Context → abstraction → normative ask** (2023, 2026): a paragraph of facts, an instruction to step back to the principle, then "should / can / how" sub-questions.
+2. **Blunt claim + "Discuss"** (2025 Q2 and Q4): test the strength of the claim ("great danger", "simply will not work").
+3. **Two-part questions** (2025 Q1, Q5): answer both halves explicitly.
+4. **Opportunity vs harm framing:** answers that only list harms miss half the question.
+5. **Rights and duties language:** "right to work from home", "right to monitor", "right to participate in a free market".
+6. **A twist stakeholder:** alcohol sellers and a price floor; for-profit firms running the public square.
+7. **Personal voice and choice:** "In your view"; "Explain which you would choose and why" (2025 Q6).
 
 ## Trend lines
-- **Longer and more scaffolded:** 2021 Q5 is nine words; every 2023 and 2026 question has a context paragraph and sub-questions.
-- **More ethics, less management technique:** 2021 asked for a strategic plan; by 2023 everything asked for a justification.
-- **Sustainability faded:** two climate/SDG questions in 2021, none since. A likely reason is that **Business Paper 2** now examines sustainable development directly (an inference, not a stated rule). 2026 Q6 (efficiency vs resilience) is the nearest relative.
-- **More interdisciplinary:** political philosophy (public square), public health (alcohol), international relations (Qatar, Russia, Gaza), political economy (far-right protests).`,
+- **Two lengths coexist:** 2025 went back to short prompts; 2023 and 2026 used long scaffolded ones. Be ready for both.
+- **A page limit:** 2025 set a maximum of **three written pages** per answer.
+- **More ethics, less technique:** but 2025 Q6 and 2026 Q6 show a practical management question is usually on offer.
+- **More interdisciplinary:** political philosophy, public health, international relations, climate justice, political economy.`,
     },
     {
       id: 'history',
@@ -104,6 +107,16 @@ This guide combines your paper analysis (built on the 2021, 2022 and 2023 papers
 | 5 | Firms in Russia | What responsibilities arise from complicity, and what scales them? | C | N | Asks for the factors, not just a verdict |
 | 6 | Inflation windfall tax | Should firms that profited from inflation be taxed on it? | C | N | Concedes the macro causes are contested |
 
+## January 2025 (2024/25)
+| Q | Surface topic | The real question underneath | Type | Mode | Distinctive |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Degrowth vs green growth | Can growth and a stable climate coexist, and what levers make change work? | E | N / S | Two parts: the choice **and** the levers |
+| 2 | Return to office | Are five-day mandates wrong, and will they work? | C | Ev | Blunt claim; separate "wrong-headed" from "won't work" |
+| 3 | ESG | Is responsible business driven by profit or by ethics? | E | Ev | Covers both investors and organisations |
+| 4 | University philanthropy | Do large gifts endanger universities' independence and reputation? | E | Ev | Self-referential; "great danger" to be tested |
+| 5 | COP29 climate finance | Why should rich nations pay, and why was the deal called inadequate? | C | N / explanatory | Two parts; global justice |
+| 6 | Late-Plate app | VC or venture philanthropy: which business model and governance? | Case | S | Requires a choice and justification |
+
 ## January 2026 (2025/26)
 | Q | Surface topic | The real question underneath | Type | Mode | Distinctive |
 | --- | --- | --- | --- | --- | --- |
@@ -115,26 +128,37 @@ This guide combines your paper analysis (built on the 2021, 2022 and 2023 papers
 | 6 | Efficiency vs resilience | Can organisations be efficient and resilient at once? | E | Ev / S | Operations/strategy question with a clear trade-off |
 
 ## Deeper themes that connect the questions
-1. **Who is responsible for what?** Platforms for content, firms in Russia and Gaza, Ireland for tax, sellers for alcohol, employers for staff. The strongest thread is the allocation of responsibility between firms, states and individuals.
+1. **Who is responsible for what?** Platforms for content, firms in Russia and Gaza, Ireland for tax, sellers for alcohol, employers for staff, rich nations for climate finance (2025). The strongest thread is the allocation of responsibility between firms, states and individuals.
 2. **Private firms doing public jobs.** Twitter as public square, social media moderation, SDGs, business schools. Should for-profit firms supply public goods?
-3. **Trade-offs under value conflict.** Qatar, Russia, tax competition, WFH vs monitoring, efficiency vs resilience. A good answer weighs two legitimate goods.
+3. **Trade-offs under value conflict.** Qatar, Russia, tax competition, WFH vs monitoring, growth vs climate (2025), efficiency vs resilience. A good answer weighs two legitimate goods.
 4. **The state reaching into markets.** Minimum tax, minimum unit pricing, windfall tax: always "is the intervention justified?"
 5. **Work and what it means.** Asked every year, from a different angle each time.
 6. **New technology: hype or substance?** Big data, crypto, AI, social media. Usually framed as opportunity vs problem.`,
     },
     {
       id: 'jan-2026-update',
-      title: 'What the January 2026 paper changes',
-      md: `> This section is new analysis based on the January 2026 paper in your files; it was not in the original three-paper analysis.
+      title: 'What the January 2025 and 2026 papers change',
+      md: `> [!risk] Correction
+> The earlier guide said sustainability had faded after 2021 and was "now Paper 2's job". The January 2025 paper set three climate questions, so climate is examinable in both papers.
 
-- **The AI question arrived** (Q4), but through the lens of **business schools**, not firms. That leaves the **firm's duty to juniors** and the **economics of AI** (bubble, market power, who captures gains) still unused, and so still the strongest 2027 bets.
-- **Platforms were absent.** After appearing in 2021, 2022 and 2023, social media didn't feature. Given the examiners' habit of returning to favourite territory with a new angle, **children and age limits** look more likely for 2027, not less.
-- **Complicity came back with a new case.** 2023 asked about Russia; 2026 asked about Gaza and the Albanese report, adding "right to participate in a free market". So "firm vs state / conflicting laws" (the Pentagon–Anthropic dispute, Ireland's Occupied Territories Act) fits a confirmed structure.
-- **Irish policy was only indirect** (far-right protests in Q2). The **Irish policy slot** (data centres, corporation-tax dependence, housing) is likely to return.
-- **Business schools appeared twice.** Expect the examiners to keep reflecting on their own role; "What is a business education for in the age of AI?" is now less likely (just asked), but a question on universities and the economy is still possible.
-- **Speculative and operations questions** (100 years; efficiency vs resilience) show the paper still includes one or two non-ethics questions as alternatives.
+## What 2025 adds
+- **Climate in force:** degrowth vs green growth, ESG, COP29 finance.
+- **Work again:** return-to-office mandates (an angle the guide had listed as "unused").
+- **Universities:** philanthropic gifts, a third self-referential question alongside 2021 and 2026.
+- **A business-model case:** compare VC and venture philanthropy, then choose.
+- **No platform, AI or Irish-policy question.**
 
-**Adjusted reading of the predictions:** keep AI and early-career work at the top; raise children and social media slightly; lower "AI and the university" (used in 2026); keep firm vs state and Ireland's growth model in the top tier.`,
+## What 2026 adds
+- **The AI question arrived** (Q4), through business schools. The economics of AI (bubble, power, who gains) is still unused.
+- **Complicity returned** with a new case (Gaza instead of Russia), adding "right to participate in a free market".
+- **Irish policy only indirectly** (protests in Q2).
+- **Speculative and operations questions** (100 years; efficiency vs resilience).
+
+## Adjusted reading
+- **Keep at the top:** work and corporate responsibility (5 of 5).
+- **Raise:** climate (from "faded" to a likely topic).
+- **Keep high but re-angle:** AI (economics and power rather than education).
+- **Hold:** platforms (overdue) and Ireland (due).`,
     },
     {
       id: 'coverage',
@@ -144,36 +168,34 @@ This guide combines your paper analysis (built on the 2021, 2022 and 2023 papers
 ## By frequency
 | Status | Topics |
 | --- | --- |
-| Every year (or nearly) | Social media / platforms (2021–23); work and employment; corporate ethical responsibility |
-| Twice or more | Tax and state intervention (minimum tax, MUP, windfall); business and geopolitics (2022, 2023, 2026); AI/data/frontier tech (2021, 2022, 2026); crises and shocks (COVID, inflation); business schools (2021, 2026 ×2) |
-| Once | Climate and business education (2021); SDGs (2021); crypto (2022); meaning of work (2022); sport and mega-events (2023); public-health regulation (2023); inflation (2023); DEIB (2026); 100-year future (2026); efficiency vs resilience (2026) |
-| Not since 2021 | Sustainability and climate; organisational strategy-writing |
+| Every paper | Work and employment; corporate ethical responsibility |
+| Three or more papers | Social media / platforms (2021–23); frontier tech (2021, 2022, 2026); universities and business schools (2021, 2025, 2026); state intervention (2022, 2023, 2025) |
+| Two papers (clustered) | Climate and sustainability (2021, 2025); Irish policy (2022, 2023); business and geopolitics (2022, 2023, and 2026 via Gaza) |
+| Once | Crypto (2022); meaning of work (2022); sport and mega-events (2023); public health (2023); inflation (2023); philanthropy (2025); VC vs social enterprise (2025); DEIB (2026); 100-year future (2026); efficiency vs resilience (2026) |
 
 ## Angles already used within the favourite territories
 | Territory | Used angles | Unused angles that fit 2026 |
 | --- | --- | --- |
-| Platforms | Business-model survival; content duties; public square | Children and age limits; platforms as gatekeepers of AI; addictive design; who should own the algorithm |
-| Work | Future; meaning; WFH rights and monitoring; AI via business schools (2026) | AI removing entry-level work; four-day week; algorithmic management; return-to-office mandates; who owns productivity gains |
-| Tech | Big data trust; crypto; AI opportunities; generative AI and education | AI and corporate power; AI bubble; AI and energy; stablecoins and private money |
-| State and market | Global minimum tax; price floor; windfall tax | Tariffs and refunds; industrial policy; state stakes in firms; competition law; housing |
-| Geopolitics | Any tension; Russia complicity; Qatar sportswashing; Gaza complicity (2026) | Economic security vs openness; defence as "ethical" investment; firms vs their own government |
+| Work | Future; meaning; WFH rights and monitoring; return to office (2025); AI via business schools (2026) | Four-day week; algorithmic management; gig workers' status; pay transparency; what firms owe juniors |
+| Responsibility | SDGs; geopolitics; Qatar; Russia; ESG (2025); philanthropy (2025); DEIB; Gaza | Firm vs its own government; conflicting national laws; returning to Russia |
+| Climate | Business schools and climate; SDGs; degrowth; ESG; COP29 finance | COP31's failure; energy security vs climate; data centres; carbon border taxes; greenwashing |
+| Platforms | Business-model survival; content duties; public square | Children and age limits; addictive design; platforms and AI |
+| Tech | Big data; crypto; AI opportunities; generative AI and education | AI bubble; AI market power; AI and energy |
+| State and market | Minimum tax; price floor; windfall tax; climate finance | Tariffs and refunds; industrial policy; housing |
 
-## Never asked (in the papers you have)
-- **Markets and finance proper:** stock markets, private equity, banking, asset bubbles, pensions. Surprising given a finance examiner.
-- **Corporate governance:** shareholder primacy, executive pay, founder control, boards. Surprising given Silver's work.
-- **Competition and market power:** Big Tech monopoly, antitrust, platform gatekeeping.
-- **Trade:** tariffs, supply chains, reshoring, China (2026 Q6 touched supply chains).
-- **Housing, inequality and wealth:** Ireland's dominant domestic issue, never touched directly.
-- **Demography, migration, health and pharma.**
-- **Consumers and marketing:** advertising, attention, influencers, boycotts.
-- **Entrepreneurship and social enterprise.** Surprising given Cannon's field.
+## Never asked (in five papers)
+- **Markets and finance proper:** stock markets, private equity, banking, pensions, despite a finance examiner on every panel.
+- **Corporate governance:** executive pay, founder control, boards.
+- **Competition and market power:** Big Tech monopoly, antitrust.
+- **Trade:** tariffs, supply chains, China.
+- **Housing, inequality, demography, migration, health and pharma.**
 
 ## Reading the gaps: three filters
-1. **Does it produce a genuine moral dilemma?** Tariffs mainly produce an economics debate; the examiners prefer value conflicts. Housing, AI and market power produce them easily.
-2. **Can a second-year with no specialist reading answer it?** Pensions policy or bank capital rules probably fail; market power and AI pass.
-3. **Did 2026 give it a headline?** A gap with a big 2026 news peg is far likelier.
+1. **Does it produce a genuine moral dilemma?**
+2. **Can a second-year with no specialist reading answer it?**
+3. **Did 2026 give it a headline?**
 
-The gaps that pass all three: **market power and Big Tech**, **corporate governance and founder power**, **trade and economic security**, and **housing**.`,
+The gaps that pass all three: **market power and Big Tech**, **founder power**, **trade and economic security**, and **housing**.`,
     },
     {
       id: 'rhymes',
@@ -218,76 +240,65 @@ Expect at least one question built on such a collision, likely with the 2023 ins
     {
       id: 'predictions',
       title: 'Ranked predictions for January 2027',
-      md: `Confidence = an estimate that **at least one of the six questions is substantially about the theme**. These are judgements from a small base, not measured probabilities. One slot usually goes to something nobody predicted.
+      md: `Confidence = an estimate that **at least one of the six questions is substantially about the theme**. These are judgements from a small base (five papers), not measured probabilities. One slot usually goes to something nobody predicted. The **Six predicted topics** tab has full notes for ranks 1–6.
 
-| Rank | Predicted theme | Confidence |
-| --- | --- | --- |
-| 1 | AI and the future of early-career work | 60% |
-| 2 | Firms caught between conscience, the state and conflicting laws | 45% |
-| 3 | AI economics: bubble, market power, who captures the gains | 45% |
-| 4 | Platforms and children: age limits and the duty of care | 40% |
-| 5 | Ireland's growth model under pressure (FDI, tariffs, data centres) | 40% |
-| 6 | Economic sovereignty vs open markets | 25% |
-| 7 | Founder power and corporate governance | 25% |
-| 8 | Windfalls and unearned gains (tariff refunds, oil profits) | 25% |
-| 9 | Prediction markets and the financialisation of everything | 20% |
-| 10 | Housing as asset vs home | 15% |
-
-**Any AI question at all: about 80%. Any Irish-policy question: about 65%. Any platform question: about 55%.**
-
-## 1. AI and the future of early-career work (60%)
-- **Underlying question:** if AI does the junior work, what do firms owe the next generation, and what is a career ladder for?
-- **Why this year:** work has appeared every year; 2026 gave hard data on young graduates in AI-exposed jobs (Stanford) and a live dispute over the cause (Vanguard).
-- **Framing:** context paragraph, then "Should firms…? What would be lost if…? Who should bear the cost?" Possibly personal.
-- **Sample wordings:** "If AI can perform much of the work traditionally given to graduates, do firms have any obligation to keep hiring and training junior staff?" · "Should the productivity gains from AI go to shareholders, workers or consumers? Defend a view."
-
-## 2. Firms between conscience, the state and conflicting laws (45%)
-- **Underlying question:** when may (or must) a company refuse a lawful demand from its own government, or obey one jurisdiction against another?
-- **Why this year:** the Pentagon–Anthropic dispute; US firms in Ireland facing the Occupied Territories Act and US anti-boycott law.
-- **Pattern:** 2022 Q6, 2023 Q5, 2026 Q3; fits Kenneth Silver's research closely.
-- **Sample wordings:** "Should a technology company be permitted to restrict how a democratically elected government uses its products?" · "Multinationals increasingly face legal obligations in one country that conflict with obligations in another. How should a firm decide which to follow?" · "Is 'corporate conscientious objection' a coherent idea?"
-
-## 3. AI economics: bubble, market power, who gains (45%)
-- **Why this year:** hyperscaler capex heading for $500bn+ in 2026; Alphabet's roughly $500bn one-day loss on 29 October.
-- **Sample wordings:** "Is the current wave of investment in AI a bubble? Does it matter if it is?" · "A handful of firms now control the computing power on which AI depends. Should this concern us?"
-
-## 4. Platforms and children (40%)
-- **Why this year:** Australia's under-16 ban, France's July 2026 law (struck down in August), Ireland's EU-presidency focus on age verification.
-- **Framing:** close to 2023 Q3: "What are the justifications… and should platforms be encouraging, discouraging or neutral?"
-
-## 5. Ireland's growth model under pressure (40%)
-- **Why this year:** pharma tariffs; IFAC's warning on "high-risk corporation tax"; data centres at about 23% of electricity.
-- **Sample wordings:** "Ireland's prosperity rests heavily on a small number of foreign multinationals. Is this a strength or a vulnerability?" · "Should Ireland continue to welcome new data centres?" · "How should a small open economy respond when its largest trading partner turns protectionist?"
-
-## 6–10. Second tier
-| Theme | Underlying question | Sample wording | Why it could appear / why not |
+| Rank | Predicted theme | Confidence | Notes tab |
 | --- | --- | --- | --- |
-| Economic sovereignty | Efficiency vs resilience in a fragmenting world | "Should Europe accept higher costs to reduce its dependence on American technology?" | Strong peg; overlaps with Ireland and trade |
-| Founder power | Can investors accept firms they cannot govern? | "Should stock exchanges allow companies whose founders cannot be removed?" | Never asked, in Silver's field; more technical |
-| Windfalls | Who deserves unearned money? | "If an unlawful tariff is refunded to an importer that passed the cost on, who is entitled to the money?" | Elegant puzzle; 2023 did windfall tax |
-| Prediction markets | Information tool or gambling? | "Should people be allowed to bet on elections, wars and natural disasters?" | Fits regulation and crypto patterns; US-centric |
-| Housing | Should housing be an investment asset? | "Are institutional investors part of the solution or the problem in Ireland's housing crisis?" | Ireland's biggest issue; never asked, perhaps by design |
+| 1 | Work: where, how and on what terms | 75% | Topic 1 |
+| 2 | Corporate responsibility: complicity, ESG, firm vs state | 75% | Topic 2 |
+| 3 | Climate, sustainability and the energy transition | 55% | Topic 3 |
+| 4 | AI economics: bubble, market power, who gains | 50% | Topic 4 |
+| 5 | Platforms and children | 40% | Topic 5 |
+| 6 | Ireland's growth model under pressure | 40% | Topic 6 |
+| 7 | Universities and business schools (self-referential) | 30% | Jan 2025 Q4; Jan 2026 Q2, Q4 |
+| 8 | Entrepreneurship / business-model case | 30% | Jan 2025 Q6 |
+| 9 | Trade and economic security | 20% | Supplementary Topic 7 |
+| 10 | Windfalls and energy shocks | 15% | Supplementary Topic 8 |
+
+**Any AI question at all: about 60%. Any Irish-policy question: about 50%. Any climate question: about 55%.**
+
+## 1. Work (75%)
+- **Underlying question:** who decides how work is organised, and in whose interest?
+- **Sample wordings:** "Should Ireland introduce a four-day working week?" · "How far should employers be permitted to monitor their employees?" · "If AI can do the work once given to graduates, what do firms owe the next generation?"
+
+## 2. Corporate responsibility (75%)
+- **Underlying question:** when may (or must) a firm put conscience above profit, law or government?
+- **Sample wordings:** "Should a technology company be permitted to restrict how a democratically elected government uses its products?" · "Multinationals face conflicting legal obligations in different countries. How should a firm decide which to follow?"
+
+## 3. Climate (55%)
+- **Why not higher:** three climate questions in 2025 may mean a rest year, as after 2021.
+- **Sample wordings:** "Is the UN climate process still fit for purpose?" · "Should energy security now take priority over climate targets?" · "Are corporate net-zero pledges worth anything?"
+
+## 4. AI economics (50%)
+- **Sample wordings:** "Is the current wave of AI investment a bubble? Does it matter if it is?" · "A handful of firms control the computing power on which AI depends. Should this concern us?"
+
+## 5. Platforms and children (40%)
+- **Sample wording:** "Should children be banned from social media, and who should enforce it?"
+
+## 6. Ireland (40%)
+- **Sample wordings:** "Is Ireland's reliance on a few foreign multinationals a strength or a vulnerability?" · "Should Ireland continue to welcome new data centres?"
 
 ## Wildcards (10–15% each)
-- **The 2026 World Cup as a consistency test:** "Were the ethical objections to Qatar 2022 equally applicable to 2026?"
-- **Returning to Russia:** "If sanctions are lifted, should the firms that left return?"
-- **Energy security:** "Should energy security now take priority over decarbonisation?"
-- **Unconventional prompts:** "Should everything be for sale?" · "Can a corporation make moral progress?" (Silver's ERC project title) · "Is it the job of business to protect democracy?" · "What does a company owe the town it leaves?" · "Should a firm ever refuse a profitable customer on moral grounds?"`,
+- **The 2026 World Cup as a consistency test** with Qatar 2023.
+- **Returning to Russia** if sanctions ease.
+- **Founder power:** "Should stock exchanges allow companies whose founders cannot be removed?"
+- **Housing:** "Are institutional investors part of the solution or the problem in Ireland's housing crisis?"
+- **Unconventional prompts:** "Should everything be for sale?" · "Is it the job of business to protect democracy?" `,
     },
     {
       id: 'examiners',
       title: 'The examiners',
-      md: `The 2022 and 2023 panels shared three internal examiners, with **Mary Keating** as external examiner all three years. Their research matches the paper's profile closely.
-
-| Examiner | Field | Research that echoes the paper |
+      md: `| Year | Internal examiners | External |
 | --- | --- | --- |
-| Kenneth Silver | Business ethics; philosopher | Corporate moral responsibility; "Corporate Weakness of Will"; whether corporations deserve moral consideration or should vote; "Markets Within the Limit of Feasibility"; an ERC grant on **Corporate Moral Progress** |
-| Martha O'Hagan-Luff | Finance | How global firms really are; social performance and the cost of equity capital |
-| Sheila Cannon | Social innovation | Social enterprise, nonprofits, civil society, digital social innovation |
+| 2021 | M. O'Hagan-Luff, E. Laing, K. Silver, N. Campbell, J. Pak, S. Cannon | M. Keating |
+| 2022 | M. O'Hagan-Luff, E. Laing, K. Silver, S. Cannon | M. Keating |
+| 2023 | Kenneth Silver, Martha O'Hagan Luff, Sheila Cannon | Mary Keating |
+| 2025 | Daniel Malan, Martha O'Hagan Luff, Norah Campbell, Gemma Donnelly-Cox | Mary Keating |
+| 2026 | Sarah Browne, Martha O'Hagan Luff, Kiera Dempsey-Brench, Soham Ghosh, Norah Campbell | Mary Lee Rhodes |
 
-- **The fingerprints:** Russia ("what factors make responsibility greater or lesser") reads like Silver's corporate-responsibility work; crypto and windfall taxes fit O'Hagan-Luff; the public-square and civil-society angles fit Cannon.
-- **Caveat:** the January 2027 panel is not published and panels rotate. Prepare for the house style, not for named individuals.
-- **Useful to know:** Silver has presented work defending the **market failures approach** to business ethics (Joseph Heath), and has argued publicly that higher education's mission goes beyond the job market.`,
+- **The constant:** Martha O'Hagan Luff (finance; social performance and the cost of capital) has sat on every panel. Expect at least one question where finance or investors matter (crypto, windfall tax, ESG, VC vs venture philanthropy).
+- **Fingerprints:** Russia ("what makes responsibility greater or lesser") fits Kenneth Silver's work on corporate moral responsibility; the public-square and civil-society angles fit Sheila Cannon; the 2025 philanthropy and venture-philanthropy questions fit Gemma Donnelly-Cox's field (non-profit management and philanthropy).
+- **Caveat:** the January 2027 panel is not published and panels rotate. Prepare for the house style, not for named individuals.`,
     },
     {
       id: 'method',
@@ -311,7 +322,9 @@ Expect at least one question built on such a collision, likely with the 2023 ins
 | Market failures approach to business ethics (Joseph Heath) | When firms owe more than legal compliance |
 | Corporate moral responsibility; complicity | Russia, Gaza, Pentagon, Occupied Territories |
 | Exit, voice and loyalty (Hirschman) | Leaving Russia, employee protests, investors in founder-controlled firms |
-| Externalities and Pigouvian taxes | Alcohol pricing, data centres, AI energy |
+| Externalities and Pigouvian taxes | Alcohol pricing, data centres, AI energy, carbon pricing |
+| Common but differentiated responsibilities | Climate finance (2025 Q5), who pays for adaptation |
+| Psychological contract; self-determination theory | Return to office, monitoring, four-day week |
 | Tax incidence | Windfall taxes, tariff refunds, minimum pricing |
 | Principal–agent problems | Executive pay, dual-class shares, AI agents |
 | Public goods and the commons | Public square, training juniors, climate |
@@ -336,13 +349,13 @@ For each top-10 theme, hold **one Irish example, one international example and o
 - **Tax incidence and public economics:** underpins windfall taxes, tariff refunds and minimum pricing. Your economics pathway is an advantage here.
 - **Energy economics:** Hormuz plus data centres make energy a business-ethics topic.
 - **Political philosophy:** legitimacy, democratic authority, public goods.
-- **Civil society and social enterprise:** never asked, despite an examiner specialising in it.
+- **Civil society and social enterprise:** asked for the first time in 2025 (Late-Plate; philanthropy). Know the difference between VC, venture philanthropy and social enterprise.
 
 ## Practice plan
 - **Practise cold:** have a friend pick a question from the Mock 2027 tab or the predictions and write under time.
 - **At least one question a week** until 4 January, and **two full papers** in the final fortnight.
 - **Read widely, briefly, weekly:** FT and Irish Times business pages, *The Economist*'s leaders, one long read a week. For each, ask: what is the dilemma, and who is caught between whom?
-- **Get the missing papers:** the 2024 and 2025 papers (Business School office, Schols Society or past candidates) would show what has already been used.`,
+- **The record is now complete:** all five published papers (2021, 2022, 2023, 2025, 2026) are on this site. No 2023/24 paper is published.`,
     },
   ],
 };

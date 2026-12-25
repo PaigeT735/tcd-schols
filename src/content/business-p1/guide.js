@@ -205,7 +205,7 @@ The gaps that pass all three: **market power and Big Tech**, **founder power**, 
 | Past question | Its structure | 2026 rhyme | What is new or inverted |
 | --- | --- | --- | --- |
 | 2023 Q5: firms in Russia; 2026 Q3: Gaza | Is a firm responsible for a state's wrongdoing? | Pentagon vs Anthropic; US firms under Ireland's Occupied Territories Act | **Inverted:** may a firm refuse its *own* democratic government, or obey one law against another? |
-| 2023 Q6: windfall tax | Who deserves unearned gains? | US tariff refunds (~$170bn); oil profits after Hormuz | Refunds are a cleaner test: the money was unlawfully taken, but often from customers, not the importer |
+| 2023 Q6: windfall tax | Who deserves unearned gains? | US tariff refunds (about $166bn); oil profits after Hormuz | Refunds are a cleaner test: the money was unlawfully taken, but often from customers, not the importer |
 | 2022 Q3: Ireland's 12.5% | Was Ireland's growth model just? | Pharma tariffs; IFAC's corporation-tax warning; data centres | Shifts from "is it fair to others?" to "is it safe for us?" |
 | 2023 Q2: Twitter as public square | Should private firms run public goods? | Child age limits; X folded into SpaceX; EU vs US platform rules | From speech to who may enter the square, and who owns it |
 | 2022 Q4: AI opportunities | Where is the value? | Capex boom; Alphabet's ~$500bn one-day drop; entry-level job losses | **Inverted:** from opportunity to cost, risk and who captures the gains |
@@ -339,7 +339,7 @@ For each top-10 theme, hold **one Irish example, one international example and o
 | Development | Know these facts cold |
 | --- | --- |
 | AI capex and Alphabet's 29 October drop | ~$500bn hyperscaler capex in 2026; ~$500bn one-day loss; capex guide $195–205bn; negative quarterly free cash flow |
-| US Supreme Court tariff ruling (20 February 2026) | 6–3; IEEPA doesn't authorise tariffs; ~$170bn refunds in play; replaced by a 10% Section 122 tariff; pharma under Section 232, EU capped at 15% |
+| US Supreme Court tariff ruling (20 February 2026) | 6–3; IEEPA doesn't authorise tariffs; about $166bn of refunds owed; replaced by a 10% Section 122 tariff; pharma under Section 232, EU capped at 15% |
 | Iran war and Hormuz (from 28 February 2026) | Largest oil disruption on record; June memorandum; prices still elevated in late October |
 | Pentagon–Anthropic dispute (February–March 2026) | Usage limits refused; "supply chain risk" label normally used for foreign adversaries; competitor signed |
 | Ireland 2026 | Data centres ~23% of electricity; Occupied Territories Act (goods only, 23 July); Budget 2027 (6 October) and IFAC's warning; EU presidency July–December; record homelessness |

@@ -240,7 +240,7 @@ body {
 .md p { color: var(--ink-1); }
 .md strong { font-weight: 600; color: var(--ink-1); }
 .md em { font-style: italic; }
-.md a { color: var(--ink-1); text-decoration: underline; text-decoration-color: var(--line-3); text-underline-offset: 2px; }
+.md a { color: var(--ink-1); text-decoration: underline; text-decoration-color: var(--line-3); text-underline-offset: 2px; overflow-wrap: anywhere; }
 .md .src { color: var(--ink-4); font-size: 0.86em; white-space: nowrap; }
 
 .md ul, .md ol { display: grid; gap: 4px; }

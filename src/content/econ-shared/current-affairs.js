@@ -29,7 +29,7 @@ export default {
   {
    "id": "tariffs",
    "title": "US tariffs: legal vs economic incidence",
-   "md": "- **Fact:** about 94% of 2025 US tariffs passed through into US import prices (NBER); the US Supreme Court ruled the emergency tariffs unlawful on 20 February 2026, and about $166bn of refunds became owed to importers. (Business Paper 1, Supplementary Topic 7.)\n- **Theory:** tax incidence (Topic 5). The importer writes the cheque, but buyers bore most of the cost. The refund goes to the legal payer, not the economic bearer.\n- **Exam use:** tax incidence questions (2016, 2020, 2023, 2024)."
+   "md": "- **Fact:** about 94% of 2025 US tariffs passed through into US import prices (NBER); the US Supreme Court ruled the emergency tariffs unlawful on 20 February 2026, and about \\$166bn of refunds became owed to importers. (Business Paper 1, Supplementary Topic 7.)\n- **Theory:** tax incidence (Topic 5). The importer writes the cheque, but buyers bore most of the cost. The refund goes to the legal payer, not the economic bearer.\n- **Exam use:** tax incidence questions (2016, 2020, 2023, 2024)."
   },
   {
    "id": "energy",

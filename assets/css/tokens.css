@@ -15,15 +15,15 @@
   color-scheme: light;
 
   /* Base: pale sky, layered with soft colour pools (see base.css) */
-  --bg: #e8e7e4;
-  --bg-raise: #eeedea;
-  --bg-sunken: #dfdedb;
+  --bg: #e9e6e0;
+  --bg-raise: #eeebe5;
+  --bg-sunken: #e0ddd7;
 
   /* Ink: deep navy rather than black */
-  --ink-1: #2b2b2f;
-  --ink-2: #4d4d53;
-  --ink-3: #6e6e75;
-  --ink-4: #97979d;
+  --ink-1: #3b3935;
+  --ink-2: #55524d;
+  --ink-3: #6f6b65;
+  --ink-4: #928e87;
 
   /* Hairlines */
   --line-1: rgba(30, 28, 25, 0.09);
@@ -33,7 +33,7 @@
   /* Frosted glass */
   --glass-chrome: rgba(234, 233, 230, 0.78);
   --glass-panel: linear-gradient(160deg, rgba(243, 242, 239, 0.7) 0%, rgba(238, 237, 234, 0.5) 100%);
-  --glass-panel-solid: #efeeeb;
+  --glass-panel-solid: #efece6;
   --glass-edge: rgba(255, 255, 255, 0.4);
   --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.45);
   --glass-shadow: 0 1px 2px rgba(40, 36, 30, 0.05), 0 12px 32px -18px rgba(40, 36, 30, 0.22);
@@ -100,42 +100,42 @@
   --edge-hi: rgba(255, 255, 255, 0.5);
   --pressed: #f1f0ed;
   --card-open: linear-gradient(160deg, rgba(243, 242, 239, 0.82), rgba(238, 237, 234, 0.62));
-  --drawer-bg: rgba(236, 235, 232, 0.95);
-  --popover: rgba(239, 238, 235, 0.97);
+  --drawer-bg: rgba(237, 234, 228, 0.96);
+  --popover: rgba(239, 236, 230, 0.98);
   --thead-bg: rgba(222, 221, 217, 0.6);
-  --sticky-th: #e9e8e5;
+  --sticky-th: #eae7e1;
   --scrim: rgba(30, 28, 25, 0.22);
   --thumb: rgba(30, 28, 25, 0.16);
   --thumb-hover: rgba(30, 28, 25, 0.28);
-  --brand-strong: #2b2b2f;
-  --brand-strong-2: #1e1e21;
-  --brand-on: #ffffff;
-  --brand-ink: #2b2b2f;
+  --brand-strong: #3b3935;
+  --brand-strong-2: #2e2c29;
+  --brand-on: #f4f1eb;
+  --brand-ink: #3b3935;
   --highlight: rgba(155, 90, 47, 0.2);
   --mark-bg: rgba(242, 241, 238, 0.7);
   --mark-line-1: #9b5a2f;
   --mark-line-2: #b9a58f;
-  --mark-dot: #ffffff;
+  --mark-dot: #f4f1eb;
   --atmos: none;
   /* Flat surfaces (no glass) */
-  --surface: #ecebe7;
-  --surface-2: #e4e3e0;
-  --side-bg: #e2e1dd;
-  --top-bg: #e8e7e4;
+  --surface: #edeae4;
+  --surface-2: #e5e2dc;
+  --side-bg: #e3e0da;
+  --top-bg: #e9e6e0;
 }
 
 /* ---------- Dark theme: deep night-blue glass ---------- */
 :root[data-theme='dark'] {
   color-scheme: dark;
   /* Neutral graphite: near-black with soft greys, colour only in the accents */
-  --bg: #1a1a1c;
-  --bg-raise: #202023;
-  --bg-sunken: #151517;
+  --bg: #232224;
+  --bg-raise: #29282b;
+  --bg-sunken: #1d1c1f;
 
-  --ink-1: #dcdcdf;
-  --ink-2: #b2b2b8;
-  --ink-3: #8e8e95;
-  --ink-4: #6c6c72;
+  --ink-1: #c9c6c0;
+  --ink-2: #aeaba5;
+  --ink-3: #908d88;
+  --ink-4: #75726e;
 
   --line-1: rgba(255, 255, 255, 0.07);
   --line-2: rgba(255, 255, 255, 0.11);
@@ -143,7 +143,7 @@
 
   --glass-chrome: rgba(14, 14, 15, 0.7);
   --glass-panel: linear-gradient(160deg, rgba(255, 255, 255, 0.07) 0%, rgba(255, 255, 255, 0.03) 100%);
-  --glass-panel-solid: #161617;
+  --glass-panel-solid: #1f1e21;
   --glass-edge: rgba(255, 255, 255, 0.1);
   --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.06);
   --glass-shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 14px 36px -18px rgba(0, 0, 0, 0.8);
@@ -173,27 +173,27 @@
   --edge-hi: rgba(255, 255, 255, 0.22);
   --pressed: rgba(255, 255, 255, 0.13);
   --card-open: linear-gradient(160deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.04));
-  --drawer-bg: rgba(24, 24, 26, 0.97);
-  --popover: rgba(36, 36, 40, 0.98);
+  --drawer-bg: rgba(33, 32, 35, 0.97);
+  --popover: rgba(44, 43, 47, 0.98);
   --thead-bg: rgba(255, 255, 255, 0.05);
-  --sticky-th: #151516;
+  --sticky-th: #1f1e21;
   --scrim: rgba(0, 0, 0, 0.55);
   --thumb: rgba(255, 255, 255, 0.14);
   --thumb-hover: rgba(255, 255, 255, 0.26);
-  --brand-strong: #ececee;
-  --brand-strong-2: #ffffff;
-  --brand-on: #111112;
-  --brand-ink: #f2f2f3;
+  --brand-strong: #d3d0ca;
+  --brand-strong-2: #dedbd5;
+  --brand-on: #1d1c1f;
+  --brand-ink: #d3d0ca;
   --highlight: rgba(255, 255, 255, 0.16);
   --mark-bg: rgba(255, 255, 255, 0.06);
-  --mark-line-1: #d6d6da;
+  --mark-line-1: #c9c6c0;
   --mark-line-2: #8f8f95;
-  --mark-dot: #0c0c0d;
+  --mark-dot: #1d1c1f;
   --atmos: none;
-  --surface: #212124;
-  --surface-2: #28282c;
-  --side-bg: #161618;
-  --top-bg: #1a1a1c;
+  --surface: #2a292c;
+  --surface-2: #313033;
+  --side-bg: #1e1d20;
+  --top-bg: #232224;
 }
 
 [data-accent='business'] { --accent: var(--accent-business); }

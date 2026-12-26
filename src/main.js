@@ -452,7 +452,7 @@ function paintTheme() {
   const dark = document.documentElement.dataset.theme === 'dark';
   $('#theme').innerHTML = dark ? icons.sun : icons.moon;
   $('#theme').setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
-  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#1a1a1c' : '#e8e7e4');
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#232224' : '#e9e6e0');
 }
 $('#theme').addEventListener('click', () => {
   const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';

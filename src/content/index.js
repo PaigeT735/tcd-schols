@@ -8,6 +8,7 @@ import mock2027 from './business-p1/mock-2027.js';
 import topicBank from './business-p1/topics.js';
 import p1predicted from './business-p1/predicted-topics.js';
 import p1kb from './business-p1/knowledge-base.js';
+import p1flash from './business-p1/flashcards.js';
 
 import p2guide from './business-p2/guide.js';
 import p2jan2021 from './business-p2/jan-2021.js';
@@ -19,6 +20,7 @@ import p2mock2027 from './business-p2/mock-2027.js';
 import p2notes570 from './business-p2/buu11570.js';
 import p2notes580 from './business-p2/buu11580.js';
 import p2strategy from './business-p2/strategy.js';
+import p2flash from './business-p2/flashcards.js';
 
 import mockSections from './business-p2-mock/index.js';
 import { ECON_P1, ECON_P4, ECON_SHARED } from './econ-index.js';
@@ -41,13 +43,13 @@ export const SUBJECTS = [
         id: 'p1',
         label: 'Paper 1',
         title: 'Business Paper 1: General Paper',
-        sittings: [guide, p1predicted, p1kb, jan2021, jan2022, jan2023, jan2025, jan2026, mock2027, topicBank],
+        sittings: [guide, p1predicted, p1flash, p1kb, jan2021, jan2022, jan2023, jan2025, jan2026, mock2027, topicBank],
       },
       {
         id: 'p2',
         label: 'Paper 2',
         title: 'Business Paper 2: Sustainable Development and Management',
-        sittings: [p2guide, p2strategy, p2notes570, p2notes580, p2jan2021, p2jan2022, p2jan2023, p2jan2025, p2jan2026, p2mock2027],
+        sittings: [p2guide, p2strategy, p2notes570, p2notes580, p2flash, p2jan2021, p2jan2022, p2jan2023, p2jan2025, p2jan2026, p2mock2027],
       },
       {
         id: 'p2-mock',

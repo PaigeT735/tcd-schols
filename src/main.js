@@ -166,6 +166,10 @@ function renderPage(route) {
     renderChapter(route);
     return;
   }
+  if (sitting.kind === 'flashcards') {
+    renderFlashcards(route);
+    return;
+  }
   if (sitting.kind === 'guide' || sitting.kind === 'notes') {
     const numbered = sitting.kind === 'notes';
     page.innerHTML =
@@ -244,6 +248,130 @@ function renderChapter(route) {
 /* ==========================================================================
    Interactions
    ========================================================================== */
+/* ==========================================================================
+   Flashcards: sets listed vertically, one large card at a time.
+   Left/right arrows (or ← →) move between cards; click (or Space) flips.
+   Route: #/<subject>/<paper>/<sitting>/<deck>/<card number>
+   ========================================================================== */
+const fc = { sitting: null, deck: null, base: '', order: [], i: 0, shuffled: false };
+const fcIcons = {
+  prev: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></svg>',
+  next: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>',
+  shuffle: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5"/><path d="M4 20 21 3"/><path d="M21 16v5h-5"/><path d="m15 15 6 6"/><path d="M4 4l5 5"/></svg>',
+};
+const deckOf = (sitting, id) => sitting.decks.find((d) => d.id === id) ?? sitting.decks[0];
+const fcCardFromHash = () => parseInt(location.hash.replace(/^#\/?/, '').split('/')[4], 10) || 1;
+
+function renderFlashcards(route) {
+  const { subject, paper, sitting } = route;
+  const deck = deckOf(sitting, route.anchor);
+  Object.assign(fc, { sitting, deck, base: href(subject, paper, sitting, deck.id), order: deck.cards.map((_, k) => k), shuffled: false });
+  $('#page').innerHTML =
+    hero(route) +
+    `<div class="fc">
+      <nav class="fc__decks" aria-label="Flashcard sets">
+        <p class="fc__decks-label">${sitting.decks.length} sets</p>
+        ${sitting.decks.map((d, k) => `<a class="fc__deck" href="${href(subject, paper, sitting, d.id)}" ${d === deck ? 'aria-current="true"' : ''}>
+          <span class="fc__deck-num">${d.num ?? k + 1}</span><span class="fc__deck-name">${inline(d.title)}</span><span class="fc__deck-count">${d.cards.length}</span></a>`).join('')}
+      </nav>
+      <section class="fc__main" aria-label="${plain(deck.title)}">
+        <div class="fc__head">
+          <p class="eyebrow">${inline(deck.label ?? 'Set ' + (deck.num ?? sitting.decks.indexOf(deck) + 1))} · ${deck.cards.length} cards</p>
+          <h2 class="fc__title">${inline(deck.title)}</h2>
+          ${deck.intro ? `<div class="fc__intro md">${md(deck.intro)}</div>` : ''}
+        </div>
+        <div class="fc__stage">
+          <button class="fc__arrow" type="button" data-fc="prev" aria-label="Previous card">${fcIcons.prev}</button>
+          <div class="fc__card" role="button" tabindex="0" data-fc="flip" data-flipped="false" aria-label="Flashcard: click to flip">
+            <div class="fc__inner">
+              <div class="fc__face fc__face--front"></div>
+              <div class="fc__face fc__face--back" aria-hidden="true"></div>
+            </div>
+          </div>
+          <button class="fc__arrow" type="button" data-fc="next" aria-label="Next card">${fcIcons.next}</button>
+        </div>
+        <div class="fc__bar">
+          <button class="fc__arrow fc__arrow--small" type="button" data-fc="prev" aria-label="Previous card">${fcIcons.prev}</button>
+          <span class="fc__count" aria-live="polite"></span>
+          <button class="fc__arrow fc__arrow--small" type="button" data-fc="next" aria-label="Next card">${fcIcons.next}</button>
+        </div>
+        <div class="fc__progress" aria-hidden="true"><span></span></div>
+        <div class="fc__foot">
+          <span class="fc__side" data-side="front">Question</span>
+          <span class="fc__hint">Click the card to flip · <kbd>←</kbd> <kbd>→</kbd> to move · <kbd>Space</kbd> to flip</span>
+          <button class="btn fc__shuffle" type="button" data-fc="shuffle" aria-pressed="false">${fcIcons.shuffle} Shuffle</button>
+        </div>
+      </section>
+    </div>`;
+  fcShow(fcCardFromHash() - 1, false);
+}
+
+function fcShow(i, push = true) {
+  const { deck, order } = fc;
+  if (!deck) return;
+  fc.i = Math.min(Math.max(i, 0), order.length - 1);
+  const card = deck.cards[order[fc.i]];
+  const el = $('.fc__card');
+  if (!el) return;
+  el.classList.add('fc__card--instant');
+  el.dataset.flipped = 'false';
+  $('.fc__face--front', el).innerHTML = `${card.tag ? `<span class="fc__tag">${inline(card.tag)}</span>` : ''}<div class="fc__q">${md(card.q)}</div>`;
+  $('.fc__face--back', el).innerHTML = `<span class="fc__tag">${card.tag ? inline(card.tag) : 'Answer'}</span><div class="fc__a md">${md(card.a)}</div>`;
+  void el.offsetWidth;
+  el.classList.remove('fc__card--instant');
+  fcSide(false);
+  $('.fc__count').textContent = `${fc.i + 1} / ${order.length}`;
+  $('.fc__progress span').style.width = `${((fc.i + 1) / order.length) * 100}%`;
+  $$('[data-fc="prev"]').forEach((b) => (b.disabled = fc.i === 0));
+  $$('[data-fc="next"]').forEach((b) => (b.disabled = fc.i === order.length - 1));
+  if (push && !fc.shuffled) history.replaceState(null, '', `${fc.base}/${fc.i + 1}`);
+}
+
+function fcSide(back) {
+  const el = $('.fc__card');
+  el.dataset.flipped = String(back);
+  $('.fc__face--front', el).setAttribute('aria-hidden', String(back));
+  $('.fc__face--back', el).setAttribute('aria-hidden', String(!back));
+  const side = $('.fc__side');
+  side.dataset.side = back ? 'back' : 'front';
+  side.textContent = back ? 'Answer' : 'Question';
+}
+const fcFlip = () => fcSide($('.fc__card').dataset.flipped !== 'true');
+const fcMove = (d) => { if (fc.i + d >= 0 && fc.i + d < fc.order.length) fcShow(fc.i + d); };
+
+function fcShuffle(btn) {
+  fc.shuffled = !fc.shuffled;
+  const n = fc.deck.cards.length;
+  fc.order = [...Array(n).keys()];
+  if (fc.shuffled) for (let k = n - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); [fc.order[k], fc.order[j]] = [fc.order[j], fc.order[k]]; }
+  btn.setAttribute('aria-pressed', String(fc.shuffled));
+  if (!fc.shuffled) history.replaceState(null, '', `${fc.base}/1`);
+  fcShow(0);
+}
+
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-fc]');
+  if (!b || !fc.deck) return;
+  if (b.dataset.fc === 'flip') { if (!fc.swiped) fcFlip(); fc.swiped = false; }
+  else if (b.dataset.fc === 'prev') fcMove(-1);
+  else if (b.dataset.fc === 'next') fcMove(1);
+  else if (b.dataset.fc === 'shuffle') fcShuffle(b);
+});
+document.addEventListener('keydown', (e) => {
+  if (!$('.fc__card') || e.target.closest('input, textarea, select') || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.key === 'ArrowRight') { e.preventDefault(); fcMove(1); }
+  else if (e.key === 'ArrowLeft') { e.preventDefault(); fcMove(-1); }
+  else if ((e.key === ' ' || e.key === 'Enter') && (e.target === document.body || e.target.closest('.fc__card'))) { e.preventDefault(); fcFlip(); }
+});
+let fcTouch = null;
+document.addEventListener('touchstart', (e) => { if (e.target.closest('.fc__card')) fcTouch = e.touches[0].clientX; }, { passive: true });
+document.addEventListener('touchend', (e) => {
+  if (fcTouch === null) return;
+  const dx = e.changedTouches[0].clientX - fcTouch;
+  fcTouch = null;
+  if (Math.abs(dx) > 50) { fc.swiped = true; fcMove(dx < 0 ? 1 : -1); setTimeout(() => (fc.swiped = false), 400); }
+});
+
 function setOpen(card, open) {
   card.dataset.open = String(open);
   const btn = $('[data-toggle]', card);
@@ -353,6 +481,7 @@ for (const s of SUBJECTS)
           });
         });
       else (t.sections ?? []).forEach((x) => INDEX.push({ where, title: x.title, url: href(s, p, t) + '', jump: `${t.id}-${x.id}`, text: plain(x.title + ' ' + x.md) }));
+      (t.decks ?? []).forEach((d) => d.cards.forEach((c, ci) => INDEX.push({ where: `${where} · ${d.short ?? d.title}`, title: plain(c.q), url: `${href(s, p, t, d.id)}/${ci + 1}`, text: plain([c.tag, c.q, c.a].join(' ')) })));
       (t.groups ?? []).forEach((g) => g.topics.forEach((x) => INDEX.push({ where: `${where} · ${g.short ?? g.title}`, title: x.title, url: href(s, p, t, x.id), text: plain([x.title, x.hook, x.md].join(' ')) })));
     }
 
@@ -418,14 +547,17 @@ $('#search-open').addEventListener('click', () => { $('.searchbox').classList.to
 let last = null;
 function route() {
   const r = parseRoute();
-  const key = `${r.subject.id}/${r.paper.id}/${r.sitting?.id}` + (r.sitting?.subpages ? `/${chapterOf(r.sitting, r.anchor).id}` : '');
+  const key = `${r.subject.id}/${r.paper.id}/${r.sitting?.id}` + (r.sitting?.subpages ? `/${chapterOf(r.sitting, r.anchor).id}` : '') + (r.sitting?.kind === 'flashcards' ? `/${deckOf(r.sitting, r.anchor).id}` : '');
   renderSidebar(r);
   renderTop(r);
+  if (r.sitting?.kind !== 'flashcards') fc.deck = null;
   if (key !== last) {
     renderPage(r);
     if (!r.sitting?.subpages) document.title = `${r.sitting ? r.sitting.label + ' · ' : ''}${r.subject.label} ${r.paper.label} · ${SITE.title}`;
     focusAnchor(r, false);
     last = key;
+  } else if (r.sitting?.kind === 'flashcards') {
+    fcShow(fcCardFromHash() - 1, false);
   } else if (!r.sitting?.subpages) {
     focusAnchor(r, true);
   }

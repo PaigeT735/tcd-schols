@@ -484,10 +484,16 @@ html[data-focus='true'] .page { padding-top: 56px; }
   .fc__deck-count { display: none; }
 }
 @media (max-width: 700px) {
-  .fc__stage { grid-template-columns: 1fr; }
+  .fc__stage { grid-template-columns: minmax(0, 1fr); }
   .fc__stage > .fc__arrow { display: none; }
   .fc__arrow--small { display: grid; }
   .fc__face { min-height: 300px; padding: 26px 20px; }
   .fc__progress, .fc__foot { margin-left: 0; margin-right: 0; }
   .fc__hint { display: none; }
 }
+/* Flashcards: keep wide tables inside the card on small screens */
+.fc__main, .fc__stage, .fc__card { min-width: 0; }
+.fc__inner { grid-template-columns: minmax(0, 1fr); }
+.fc__face { min-width: 0; }
+.fc__face table { display: block; max-width: 100%; overflow-x: auto; }
+@media (max-width: 700px) { .fc__face table { font-size: 0.86em; } .fc__face th, .fc__face td { padding: 6px 8px; } }

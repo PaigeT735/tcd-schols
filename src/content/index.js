@@ -23,6 +23,8 @@ import p2strategy from './business-p2/strategy.js';
 import p2flash from './business-p2/flashcards.js';
 
 import mockSections from './business-p2-mock/index.js';
+import cramP1 from './business-cram/paper-1.js';
+import cramP2 from './business-cram/paper-2.js';
 import { ECON_P1, ECON_P4, ECON_SHARED } from './econ-index.js';
 
 export const SITE = { title: 'Schols Revision' };
@@ -56,6 +58,12 @@ export const SUBJECTS = [
         label: 'P2 Mock Exam',
         title: 'Business Paper 2 Mock Exam: twelve sections of notes',
         sittings: mockSections,
+      },
+      {
+        id: 'cram',
+        label: 'Pre-Exam Cram',
+        title: 'Concise Study Guide – Pre-Exam Cram: all of Paper 1 and Paper 2 for a five-hour final revision',
+        sittings: [cramP1, cramP2],
       },
     ],
   },

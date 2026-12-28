@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 530" width="720" height="530" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2f6f9f"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="530" fill="#ffffff"/>
+
+  <!-- soil band -->
+  <rect x="20" y="318" width="680" height="104" rx="10" fill="#f1e9dc" stroke="#c9b79c"/>
+  <text x="34" y="338" font-size="12" fill="#7a6447" font-weight="bold">SOIL</text>
+
+  <!-- atmosphere -->
+  <rect x="225" y="18" width="270" height="62" rx="10" fill="#e4eef8" stroke="#6f93b6"/>
+  <text x="360" y="44" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f3550">Atmosphere: N₂ gas</text>
+  <text x="360" y="64" font-size="12" text-anchor="middle" fill="#1f3550">~78% of air · unusable (strong triple bond)</text>
+
+  <!-- organisms -->
+  <rect x="470" y="170" width="190" height="62" rx="10" fill="#e5f1e2" stroke="#6e9a63"/>
+  <text x="565" y="195" font-size="14" text-anchor="middle" font-weight="bold" fill="#24401f">Plants</text>
+  <text x="565" y="214" font-size="11.5" text-anchor="middle" fill="#24401f">build proteins, DNA, chlorophyll</text>
+  <rect x="255" y="170" width="170" height="62" rx="10" fill="#e5f1e2" stroke="#6e9a63"/>
+  <text x="340" y="195" font-size="14" text-anchor="middle" font-weight="bold" fill="#24401f">Animals</text>
+  <text x="340" y="214" font-size="11.5" text-anchor="middle" fill="#24401f">get nitrogen by eating</text>
+  <line x1="470" y1="201" x2="429" y2="201" stroke="#333" stroke-width="1.8" marker-end="url(#ah)"/>
+  <text x="449" y="193" font-size="11" text-anchor="middle" fill="#333">eaten</text>
+
+  <!-- soil forms -->
+  <rect x="55" y="350" width="160" height="52" rx="8" fill="#ffffff" stroke="#9c8565"/>
+  <text x="135" y="372" font-size="14" text-anchor="middle" font-weight="bold" fill="#3d2f1c">Ammonium</text>
+  <text x="135" y="391" font-size="12" text-anchor="middle" fill="#3d2f1c">NH₄⁺</text>
+  <rect x="285" y="350" width="150" height="52" rx="8" fill="#ffffff" stroke="#9c8565"/>
+  <text x="360" y="372" font-size="14" text-anchor="middle" font-weight="bold" fill="#3d2f1c">Nitrite</text>
+  <text x="360" y="391" font-size="12" text-anchor="middle" fill="#3d2f1c">NO₂⁻</text>
+  <rect x="505" y="350" width="160" height="52" rx="8" fill="#ffffff" stroke="#9c8565"/>
+  <text x="585" y="372" font-size="14" text-anchor="middle" font-weight="bold" fill="#3d2f1c">Nitrate</text>
+  <text x="585" y="391" font-size="12" text-anchor="middle" fill="#3d2f1c">NO₃⁻</text>
+
+  <!-- 1 fixation -->
+  <path d="M225,50 C120,55 95,200 118,346" fill="none" stroke="#333" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="126" y="146" font-size="13.5" font-weight="bold" fill="#111">1 Fixation</text>
+  <text x="126" y="163" font-size="11" fill="#333">bacteria (nitrogenase;</text>
+  <text x="126" y="177" font-size="11" fill="#333">root nodules), lightning,</text>
+  <text x="126" y="191" font-size="11" fill="#333">Haber–Bosch</text>
+
+  <!-- 2 ammonification -->
+  <path d="M300,232 C280,290 230,320 200,348" fill="none" stroke="#333" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="246" y="268" font-size="13.5" font-weight="bold" fill="#111" text-anchor="end">2 Ammonification</text>
+  <text x="246" y="285" font-size="11.5" fill="#333" text-anchor="end">decomposers break down</text>
+  <text x="246" y="300" font-size="11.5" fill="#333" text-anchor="end">dead matter, dung, urine</text>
+
+  <!-- 3 nitrification -->
+  <line x1="215" y1="376" x2="281" y2="376" stroke="#333" stroke-width="2" marker-end="url(#ah)"/>
+  <line x1="435" y1="376" x2="501" y2="376" stroke="#333" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="360" y="342" font-size="13.5" font-weight="bold" fill="#111" text-anchor="middle">3 Nitrification (soil bacteria)</text>
+
+  <!-- 4 assimilation -->
+  <line x1="565" y1="349" x2="565" y2="236" stroke="#333" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="575" y="270" font-size="13.5" font-weight="bold" fill="#111">4 Assimilation</text>
+  <text x="575" y="287" font-size="11.5" fill="#333">roots absorb nitrate</text>
+  <text x="575" y="302" font-size="11.5" fill="#333">(and ammonium)</text>
+
+  <!-- 5 denitrification -->
+  <path d="M665,376 C715,330 712,110 497,52" fill="none" stroke="#333" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="626" y="112" font-size="13.5" font-weight="bold" fill="#111" text-anchor="end">5 Denitrification</text>
+  <text x="626" y="130" font-size="11.5" fill="#333" text-anchor="end">waterlogged soils, wetlands</text>
+  <text x="626" y="145" font-size="11.5" fill="#333" text-anchor="end">nitrate → N₂ (some N₂O)</text>
+
+  <!-- leaching -->
+  <rect x="455" y="458" width="245" height="54" rx="10" fill="#dcebf5" stroke="#5f8db3"/>
+  <text x="577" y="481" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f3550">Rivers, lakes, groundwater</text>
+  <text x="577" y="499" font-size="11.5" text-anchor="middle" fill="#1f3550">excess nutrients → eutrophication</text>
+  <line x1="585" y1="403" x2="585" y2="455" stroke="#2f6f9f" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ahb)"/>
+  <text x="510" y="436" font-size="11.5" fill="#2f6f9f" text-anchor="end">leaching (nitrate dissolves in rain)</text>
+
+  <!-- balance note -->
+  <text x="30" y="458" font-size="12.5" font-weight="bold" fill="#111">6 Balance (dynamic equilibrium)</text>
+  <text x="30" y="476" font-size="11.5" fill="#333">tap = fixation · drain = denitrification</text>
+  <text x="30" y="492" font-size="11.5" fill="#333">water level = reactive nitrogen in ecosystems</text>
+  <text x="30" y="508" font-size="11.5" fill="#333">Haber–Bosch opened the tap; the drain didn't speed up</text>
+</svg>

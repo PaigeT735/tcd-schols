@@ -49,7 +49,7 @@ export function inline(text) {
 /* Typed callouts: > [!kind] Optional label */
 const CALLOUTS = {
   key: 'Key concept', stat: 'Key statistics', evidence: 'Evidence', case: 'Case study',
-  counter: 'Counter-argument', risk: 'Caution', exam: 'Exam insight', judge: 'Judgement', angle: 'Question angles',
+  counter: 'Counter-argument', risk: 'Caution', exam: 'Exam insight', judge: 'Judgement', angle: 'Question angles', found: 'From first year',
 };
 
 const LIST_RE = /^(\s*)([-*•]|\d+[.)])\s+(.*)$/;

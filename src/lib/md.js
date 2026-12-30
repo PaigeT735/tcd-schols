@@ -36,6 +36,7 @@ export function inline(text) {
   text = tokenize(String(text ?? ''));
   let s = esc(text);
   s = s.replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+  s = s.replace(/\[([^\]]+)\]\((#\/[^)\s]+)\)/g, '<a href="$2">$1</a>');
   // bold may contain *italic* runs (e.g. **Author, *Title* (2007)**)
   s = s.replace(/\*\*((?:[^*]|\*(?!\*))+?)\*\*/g, '<strong>$1</strong>');
   s = s.replace(/_\((Source[^)]*)\)_/g, '<span class="src">($1)</span>');
@@ -128,7 +129,7 @@ export function md(src = '') {
       // !fig name | caption  ->  assets/fig/name.svg
       const [name, ...cap] = line.replace(/^!fig\s+/, '').split('|');
       const caption = cap.join('|').trim();
-      html += `<figure class="fig${name.trim().startsWith('gs-') ? ' fig--wide' : ''}"><img src="assets/fig/${name.trim()}.svg" alt="${esc(caption.replace(/\u0000\d+\u0000/g, '').replace(/[*_]/g, ''))}" loading="lazy">${caption ? `<figcaption>${inline(caption)}</figcaption>` : ''}</figure>`;
+      html += `<figure class="fig${/^(gs|rev)-/.test(name.trim()) ? ' fig--wide' : ''}"><img src="assets/fig/${name.trim()}.svg" alt="${esc(caption.replace(/\u0000\d+\u0000/g, '').replace(/[*_]/g, ''))}" loading="lazy">${caption ? `<figcaption>${inline(caption)}</figcaption>` : ''}</figure>`;
       i++;
     } else if (/^!stat\s/.test(line)) {
       const block = [];

@@ -8,7 +8,7 @@ export default {
   "text": "Original paper"
  },
  "title": "January 2026 paper (XSCH3420)",
- "summary": "The last O'Toole–Matthews paper: compulsory labour supply plus the familiar intertemporal, production, market-structure and welfare questions. From 2027 the paper changes (see below).",
+ "summary": "The last O'Toole–Matthews paper: compulsory labour supply plus the familiar intertemporal, production, market-structure and welfare questions. From 2027 the paper changes (see below). Your own revision plans for Q3, Q4 and Q5 of this paper are in the [Revision Plans](#/econ/p1/plans/wage-rise) tab.",
  "meta": [
   [
    "Code",

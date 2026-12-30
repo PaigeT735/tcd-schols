@@ -8,7 +8,7 @@ export default {
   "text": "Original paper"
  },
  "title": "January 2025 paper (XSCH3420)",
- "summary": "Compulsory game theory, with the twist that the number of sellers varies. Q3(c) revives the 2017 smuggled-cigarettes question.",
+ "summary": "Compulsory game theory, with the twist that the number of sellers varies. Q3(c) revives the 2017 smuggled-cigarettes question. Your own revision plans for every question on this paper are in the [Revision Plans](#/econ/p1/plans/p2025-q1) tab.",
  "meta": [
   [
    "Code",

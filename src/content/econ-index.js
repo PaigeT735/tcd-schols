@@ -2,6 +2,7 @@
 import P1_guide from './econ-p1/guide.js';
 import P1_notes from './econ-p1/notes.js';
 import P1_graphs from './econ-p1/graphs.js';
+import P1_plans from './econ-p1/plans.js';
 import P1_trends from './econ-p1/trends.js';
 import P1_mock_1 from './econ-p1/mock-1.js';
 import P1_mock_2 from './econ-p1/mock-2.js';
@@ -49,6 +50,6 @@ import SH_current_affairs from './econ-shared/current-affairs.js';
 import SH_mapping from './econ-shared/mapping.js';
 import SH_report from './econ-shared/report.js';
 
-export const ECON_P1 = [P1_guide, P1_notes, P1_graphs, P1_trends, P1_mock_1, P1_mock_2, P1_mock_3, P1_y2026, P1_y2025, P1_y2024, P1_y2023, P1_y2022, P1_y2021, P1_y2020, P1_y2019, P1_y2018, P1_y2017, P1_y2016, P1_y2015, P1_y2014, P1_y2013, SH_topic_bank, P1_sources];
+export const ECON_P1 = [P1_guide, P1_notes, P1_graphs, P1_plans, P1_trends, P1_mock_1, P1_mock_2, P1_mock_3, P1_y2026, P1_y2025, P1_y2024, P1_y2023, P1_y2022, P1_y2021, P1_y2020, P1_y2019, P1_y2018, P1_y2017, P1_y2016, P1_y2015, P1_y2014, P1_y2013, SH_topic_bank, P1_sources];
 export const ECON_P4 = [P4_guide, P4_trends, P4_mock_1, P4_mock_2, P4_mock_3, P4_y2026, P4_y2025, P4_y2024, P4_y2023, P4_y2022, P4_y2021, P4_y2020, P4_y2019, P4_y2018, P4_y2017, P4_y2016, P4_y2015, P4_y2014, P4_y2013, SH_topic_bank, P4_sources];
 export const ECON_SHARED = [SH_topic_bank, SH_index, SH_formulas, SH_readings, SH_current_affairs, SH_mapping, SH_report];

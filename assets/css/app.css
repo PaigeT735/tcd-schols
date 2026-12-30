@@ -394,6 +394,9 @@ html[data-focus='true'] .page { padding-top: 56px; }
 .md figure.fig { margin: 18px 0; padding: 14px; border-radius: 8px; background: var(--surface-2); text-align: center; }
 .md figure.fig img { max-width: min(100%, 560px); height: auto; display: block; margin: 0 auto; }
 [data-theme='dark'] .md figure.fig img { filter: invert(0.88) hue-rotate(180deg); }
+/* Graphs & Shifts diagrams: full content width; on phones scroll sideways rather than shrink the labels */
+.md figure.fig--wide img { max-width: 100%; }
+@media (max-width: 700px) { .md figure.fig--wide { overflow-x: auto; } .md figure.fig--wide img { max-width: none; width: 660px; } }
 .md figure.fig figcaption { margin-top: 8px; font-size: 0.86rem; color: var(--ink-3); }
 .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.74rem; font-weight: 600; letter-spacing: 0.02em; vertical-align: middle; }
 .badge--orig { background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); }

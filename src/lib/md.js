@@ -128,7 +128,7 @@ export function md(src = '') {
       // !fig name | caption  ->  assets/fig/name.svg
       const [name, ...cap] = line.replace(/^!fig\s+/, '').split('|');
       const caption = cap.join('|').trim();
-      html += `<figure class="fig"><img src="assets/fig/${name.trim()}.svg" alt="${esc(caption.replace(/\u0000\d+\u0000/g, '').replace(/[*_]/g, ''))}" loading="lazy">${caption ? `<figcaption>${inline(caption)}</figcaption>` : ''}</figure>`;
+      html += `<figure class="fig${name.trim().startsWith('gs-') ? ' fig--wide' : ''}"><img src="assets/fig/${name.trim()}.svg" alt="${esc(caption.replace(/\u0000\d+\u0000/g, '').replace(/[*_]/g, ''))}" loading="lazy">${caption ? `<figcaption>${inline(caption)}</figcaption>` : ''}</figure>`;
       i++;
     } else if (/^!stat\s/.test(line)) {
       const block = [];
